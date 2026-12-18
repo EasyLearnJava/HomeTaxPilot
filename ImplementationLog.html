@@ -30,7 +30,7 @@
 <table>
   <tr><th>#</th><th>Step</th><th>Status</th><th>Date</th></tr>
   <tr><td>1</td><td>Set up the project</td><td class="done">Done</td><td>2026-12-18</td></tr>
-  <tr><td>2</td><td>Collect and prepare the documents</td><td class="todo">Not started</td><td></td></tr>
+  <tr><td>2</td><td>Collect and prepare the documents</td><td class="done">Done</td><td>2026-12-18</td></tr>
   <tr><td>3</td><td>Build the basic RAG (Levels 0 to 3)</td><td class="todo">Not started</td><td></td></tr>
   <tr><td>4</td><td>Improve chunking (Levels 4a to 4f)</td><td class="todo">Not started</td><td></td></tr>
   <tr><td>5</td><td>Improve search (Levels 5 and 6)</td><td class="todo">Not started</td><td></td></tr>
@@ -110,6 +110,70 @@ PASS  Chroma: stored one vector and found it again
 
 <h3>Result</h3>
 <p class="done">Step 1 is done: the project installs, reads the PDFs, reaches both models, and is in git.</p>
+
+<h2>Step 2: Collect and prepare the documents</h2>
+<p><strong>Goal:</strong> know exactly which documents we use, where they came from, and be able to tell when a new edition comes out. Keep the search test questions safe inside the project.</p>
+
+<h3>2.1 The documents</h3>
+<p>All nine files are official Texas Comptroller of Public Accounts documents, downloaded on 2026-12-16 into <code>docs/2026</code>.</p>
+<table>
+  <tr><th>Number</th><th>Document</th><th>Edition</th><th>Tax year</th><th>Pages</th></tr>
+  <tr><td>96-1425</td><td><a href="https://comptroller.texas.gov/taxes/property-tax/docs/96-1425.pdf">Texas Property Tax Basics</a></td><td>January 2026</td><td>2026</td><td>49</td></tr>
+  <tr><td>96-1740</td><td><a href="https://comptroller.texas.gov/taxes/property-tax/docs/96-1740.pdf">Texas Property Tax Exemptions</a></td><td>January 2026</td><td>2026</td><td>27</td></tr>
+  <tr><td>96-308</td><td><a href="https://comptroller.texas.gov/taxes/property-tax/docs/96-308.pdf">Appraisal Review Board Training Manual</a></td><td>January 2026</td><td>2026</td><td>115</td></tr>
+  <tr><td>96-295</td><td><a href="https://comptroller.texas.gov/taxes/property-tax/docs/96-295.pdf">Taxpayer Assistance Pamphlet</a></td><td>January 1, 2026</td><td>2026</td><td>2</td></tr>
+  <tr><td>50-114</td><td><a href="https://comptroller.texas.gov/forms/50-114.pdf">Residence Homestead Exemption Application</a></td><td>Rev. 02-26/39</td><td>2026</td><td>4</td></tr>
+  <tr><td>50-132</td><td><a href="https://comptroller.texas.gov/forms/50-132.pdf">Property Owner's Notice of Protest</a></td><td>03-26/28</td><td>2026</td><td>3</td></tr>
+  <tr><td>2025 county</td><td><a href="https://comptroller.texas.gov/taxes/property-tax/docs/2025-county-rates-levies.xlsx">County Tax Rates and Levies</a></td><td>2025 rates</td><td>2025</td><td>spreadsheet</td></tr>
+  <tr><td>2025 city</td><td><a href="https://comptroller.texas.gov/taxes/property-tax/docs/2025-city-rates-levies.xlsx">City Tax Rates and Levies</a></td><td>2025 rates</td><td>2025</td><td>spreadsheet</td></tr>
+  <tr><td>2025 school</td><td><a href="https://comptroller.texas.gov/taxes/property-tax/docs/2025-school-district-rates-levies.xlsx">School District Tax Rates and Levies</a></td><td>2025 rates</td><td>2025</td><td>spreadsheet</td></tr>
+</table>
+<p>The newest published rates are for tax year 2025, so the rate spreadsheets are one year behind the guides. That is normal: rates are set in the fall and published the next year.</p>
+
+<h3>2.2 The source list</h3>
+<p><code>docs/2026/sources.json</code> records, for each file: title, number, link, edition, tax year, download date, size, a fingerprint (SHA-256) and the website's version stamp (ETag and last-modified date).</p>
+<ul>
+  <li>The fingerprint proves our copy has not changed.</li>
+  <li>The version stamp lets us ask the website, later, whether the file has changed there.</li>
+  <li>On 2026-12-18 the website's file sizes matched every downloaded copy, so our copies are current.</li>
+</ul>
+
+<h3>2.3 The document check</h3>
+<p><code>rag/check_documents.py</code> checks every file against the source list and checks the test questions. With <code>--online</code> it also asks the Comptroller's website whether any file has changed. Only the file links are sent, no personal data.</p>
+<pre>uv run python rag/check_documents.py --online</pre>
+<pre>PASS  96-1425: Texas Property Tax Basics, January 2026, tax year 2026
+PASS  96-1740: Texas Property Tax Exemptions, January 2026, tax year 2026
+PASS  96-308: Appraisal Review Board Training Manual, January 2026, tax year 2026
+PASS  96-295: Taxpayer Assistance Pamphlet, January 1, 2026, tax year 2026
+PASS  50-114: Residence Homestead Exemption Application, Rev. 02-26/39, tax year 2026
+PASS  50-132: Property Owner's Notice of Protest, 03-26/28, tax year 2026
+PASS  2025-county: County Tax Rates and Levies, 2025 rates, tax year 2025
+PASS  2025-city: City Tax Rates and Levies, 2025 rates, tax year 2025
+PASS  2025-school: School District Tax Rates and Levies, 2025 rates, tax year 2025
+PASS  Source list: every file is listed
+PASS  Test questions: 174 questions, 316 evidence passages, all from listed files
+PASS  Online 96-1425: same as our copy
+  ... (same for the other eight files)
+
+20 of 20 checks passed</pre>
+<p class="note">Run the online check every few weeks, and always in January. A "changed online" result means a new edition may be out, which starts the yearly update in Step 8.</p>
+
+<h3>2.4 The search test questions</h3>
+<p><code>tests/data/search_questions.json</code> holds the 174 questions from the chunking study: 48 written by hand and 126 written by a separate agent from random passages. They were in a temporary folder, so they are now saved in the project.</p>
+<ul>
+  <li>Each question lists the facts it needs. Each fact lists one or more passages that answer it, with the file, page and exact text. Any one passage counts.</li>
+  <li>The answer is marked by its text, not by a chunk number, so the questions still work when we change how documents are split.</li>
+  <li>Page numbers start at 1 and were checked against the PDFs: all 254 passages found word for word are on the stated page, and one more starts at the bottom of the page before.</li>
+  <li>61 of the 316 passages are not word for word in the raw PDF text, because they come from cleaned text (repaired words, joined lines, table rows). Level 4a must therefore match passages loosely, ignoring spacing and small differences.</li>
+</ul>
+
+<h3>2.5 Tests</h3>
+<p><code>tests/test_documents.py</code> checks the fingerprints, that every file is listed, that each source has a link, year and date, and that the questions are complete. No network is needed.</p>
+<pre>uv run pytest -q
+19 passed in 2.13s</pre>
+
+<h3>Result</h3>
+<p class="done">Step 2 is done: every document is listed with its source, tax year and download date, its fingerprint is checked, and the 174 test questions are saved in the project.</p>
 
 </body>
 </html>

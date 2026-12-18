@@ -1,0 +1,3182 @@
+{
+ "note": "Search test questions for HomeTaxPilot. Every need must be found; any one alternative counts. Evidence is exact text from the cleaned 2026 documents, with file and page.",
+ "count": 174,
+ "questions": [
+  {
+   "id": 1,
+   "source": "hand",
+   "question": "How much is the school homestead exemption?",
+   "needs": [
+    [
+     {
+      "file": "property-tax-exemptions-96-1740.pdf",
+      "page": 7,
+      "text": "$140,000 exemption on residence homesteads"
+     },
+     {
+      "file": "property-tax-exemptions-96-1740.pdf",
+      "page": 26,
+      "text": "General Residence Homestead; Tax Code Section: 11.13(b); Taxing Unit: School Districts; Total or Partial: Partial; Mandatory or Local Option: Mandatory; Amount: $140,000"
+     },
+     {
+      "file": "property-tax-basics-96-1425.pdf",
+      "page": 14,
+      "text": "$140,000 residence homestead exemption"
+     }
+    ]
+   ]
+  },
+  {
+   "id": 2,
+   "source": "hand",
+   "question": "I am turning 65. What extra homestead exemption do I get from the school district?",
+   "needs": [
+    [
+     {
+      "file": "property-tax-exemptions-96-1740.pdf",
+      "page": 8,
+      "text": "additional $60,000 residence homestead exemption to persons age 65 or older or disabled"
+     },
+     {
+      "file": "property-tax-exemptions-96-1740.pdf",
+      "page": 26,
+      "text": "Age 65 or Older or Disabled; Tax Code Section: 11.13(c); Taxing Unit: School Districts; Total or Partial: Partial; Mandatory or Local Option: Mandatory; Amount: $60,000"
+     },
+     {
+      "file": "property-tax-basics-96-1425.pdf",
+      "page": 17,
+      "text": "additional $60,000 residence homestead exemption to persons age 65 or older or disabled"
+     }
+    ]
+   ]
+  },
+  {
+   "id": 3,
+   "source": "hand",
+   "question": "When is the deadline to file my homestead exemption application?",
+   "needs": [
+    [
+     {
+      "file": "arb-training-manual-96-308.pdf",
+      "page": 69,
+      "text": "general deadline for filing an exemption application is before May 1"
+     },
+     {
+      "file": "property-tax-exemptions-96-1740.pdf",
+      "page": 4,
+      "text": "general deadline for filing an exemption application is before May 1"
+     },
+     {
+      "file": "homestead-exemption-form-50-114.pdf",
+      "page": 3,
+      "text": "due no later than April 30 of the year for which you are requesting the exemption"
+     },
+     {
+      "file": "property-tax-basics-96-1425.pdf",
+      "page": 15,
+      "text": "general deadline for filing an exemption application is before May 1"
+     },
+     {
+      "file": "property-tax-basics-96-1425.pdf",
+      "page": 16,
+      "text": "Return the form(s) to the appraisal district office after Jan. 1 but no later than April 30"
+     }
+    ]
+   ]
+  },
+  {
+   "id": 4,
+   "source": "hand",
+   "question": "I forgot to apply for my homestead exemption last year. Can I still get it?",
+   "needs": [
+    [
+     {
+      "file": "arb-training-manual-96-308.pdf",
+      "page": 83,
+      "text": "must apply for the exemption no later than two years after the tax year’s delinquency date"
+     },
+     {
+      "file": "homestead-exemption-form-50-114.pdf",
+      "page": 3,
+      "text": "late application for a residence homestead exemption, including age 65 or older or disabled, up to two years after the filing deadline"
+     },
+     {
+      "file": "homestead-exemption-form-50-114.pdf",
+      "page": 3,
+      "text": "late application for a residence homestead exemption, including age 65 or older or disabled, up to two years after the filing deadline."
+     },
+     {
+      "file": "property-tax-basics-96-1425.pdf",
+      "page": 15,
+      "text": "disabled exemption application, up to two years after the date the taxes on the property become delinquent"
+     }
+    ]
+   ]
+  },
+  {
+   "id": 5,
+   "source": "hand",
+   "question": "What is the deadline to protest my property value?",
+   "needs": [
+    [
+     {
+      "file": "arb-training-manual-96-308.pdf",
+      "page": 29,
+      "text": "last day for filing most protests is May 15, or not later than 30 days after the date the notice was delivered to the property owner."
+     },
+     {
+      "file": "taxpayer-assistance-pamphlet-96-295.pdf",
+      "page": 1,
+      "text": "no later than May 15 or 30 days after the appraisal district mailed the notice of appraised value, whichever is later"
+     },
+     {
+      "file": "property-tax-basics-96-1425.pdf",
+      "page": 26,
+      "text": "usual protest filing deadline is May 15 or 30 days after the notice of appraised value’s delivery date, whichever is later."
+     },
+     {
+      "file": "property-tax-basics-96-1425.pdf",
+      "page": 27,
+      "text": "A property owner must file the notice of protest before May 15 or no later than 30 days after the date the appraisal district mailed the notice of appraised value, whichever is later"
+     }
+    ]
+   ]
+  },
+  {
+   "id": 6,
+   "source": "hand",
+   "question": "I missed the deadline to protest. Can I still do it?",
+   "needs": [
+    [
+     {
+      "file": "arb-training-manual-96-308.pdf",
+      "page": 31,
+      "text": "misses the original deadline for good cause may still file a protest"
+     },
+     {
+      "file": "property-tax-basics-96-1425.pdf",
+      "page": 27,
+      "text": "files an untimely notice of protest before the ARB approves the appraisal records, the property owner is entitled to a hearing only if the board decides that the property owner had good reason for failing to meet the deadline"
+     }
+    ],
+    [
+     {
+      "file": "arb-training-manual-96-308.pdf",
+      "page": 31,
+      "text": "The deadline in this case is the day before the ARB approves the appraisal records"
+     },
+     {
+      "file": "property-tax-basics-96-1425.pdf",
+      "page": 27,
+      "text": "files an untimely notice of protest before the ARB approves the appraisal records"
+     }
+    ]
+   ]
+  },
+  {
+   "id": 7,
+   "source": "hand",
+   "question": "The appraisal district never mailed me a notice. Can I still protest?",
+   "needs": [
+    [
+     {
+      "file": "arb-training-manual-96-308.pdf",
+      "page": 31,
+      "text": "may contest a protest filing deadline by claiming the appraisal district or ARB did not mail a required notice"
+     },
+     {
+      "file": "property-tax-basics-96-1425.pdf",
+      "page": 33,
+      "text": "hear the protest if the appraisal district did not send the property owner a required notice"
+     }
+    ]
+   ]
+  },
+  {
+   "id": 8,
+   "source": "hand",
+   "question": "How much can the appraised value of my home go up in one year?",
+   "needs": [
+    [
+     {
+      "file": "arb-training-manual-96-308.pdf",
+      "page": 64,
+      "text": "residence homestead’s appraised value for a tax year cannot exceed 10 percent of the previous tax year’s appraised value"
+     },
+     {
+      "file": "property-tax-basics-96-1425.pdf",
+      "page": 12,
+      "text": "residence homestead’s appraised value to not exceed the lesser of: • the property’s market value; or • the sum of: 10 percent of the property’s appraised value for last year; the property’s appraised value for last year; and the market value of all new improvements to the property"
+     }
+    ]
+   ]
+  },
+  {
+   "id": 9,
+   "source": "hand",
+   "question": "When does the cap on my home's appraised value start?",
+   "needs": [
+    [
+     {
+      "file": "arb-training-manual-96-308.pdf",
+      "page": 64,
+      "text": "limitation takes effect for a residence homestead on Jan. 1 of the tax year following the first tax year the owner qualifies that property for the residence homestead exemption"
+     },
+     {
+      "file": "property-tax-basics-96-1425.pdf",
+      "page": 12,
+      "text": "appraisal limitation takes effect on Jan. 1 of the tax year following the year in which the homeowner qualifies for the homestead exemption"
+     }
+    ]
+   ]
+  },
+  {
+   "id": 10,
+   "source": "hand",
+   "question": "Is there a limit on how fast the value of my rental house can increase?",
+   "needs": [
+    [
+     {
+      "file": "arb-training-manual-96-308.pdf",
+      "page": 65,
+      "text": "qualifying real property’s appraised value for a tax year cannot exceed 20 percent of the previous tax year’s appraised value"
+     },
+     {
+      "file": "property-tax-basics-96-1425.pdf",
+      "page": 13,
+      "text": "appraised value of qualifying real property to not exceed the lesser of: • the property’s market value; or • the sum of: 20 percent of the property’s appraised value for last year; the property’s appraised value for last year; and the market value of all new improvements to the property"
+     }
+    ],
+    [
+     {
+      "file": "arb-training-manual-96-308.pdf",
+      "page": 65,
+      "text": "circuit breaker limitation expires on Dec. 31, 2026"
+     },
+     {
+      "file": "property-tax-basics-96-1425.pdf",
+      "page": 13,
+      "text": "circuit breaker limitation expires on Dec. 31, 2026"
+     }
+    ]
+   ]
+  },
+  {
+   "id": 11,
+   "source": "hand",
+   "question": "What identification do I need for the homestead application?",
+   "needs": [
+    [
+     {
+      "file": "property-tax-exemptions-96-1740.pdf",
+      "page": 7,
+      "text": "copy of the applicant’s driver’s license or state identification card"
+     },
+     {
+      "file": "homestead-exemption-form-50-114.pdf",
+      "page": 3,
+      "text": "Attach a copy of each property owner’s driver’s license or state-issued personal identification certificate"
+     }
+    ]
+   ]
+  },
+  {
+   "id": 12,
+   "source": "hand",
+   "question": "I inherited my mother's house and my name is not on the deed. What papers do I need for a homestead exemption?",
+   "needs": [
+    [
+     {
+      "file": "property-tax-exemptions-96-1740.pdf",
+      "page": 5,
+      "text": "heir property owner not specifically identified as the residence homestead owner on a deed or other recorded instrument in the county where the property is located must provide: • an affidavit establishing ownership interest in the property; • a copy of the prior property owner’s death certificate; • a copy of the property’s most recent utility bill; and • a citation of any court record relating to the applicant’s ownership of the property, if available"
+     },
+     {
+      "file": "homestead-exemption-form-50-114.pdf",
+      "page": 3,
+      "text": "heir property owner not specifically identified as the residence homestead owner on a deed or other recorded instrument in the county where the property is located must provide: • an affidavit establishing ownership of interest in the property (see Form 50-114-A); • a copy of the prior property owner’s death certificate; • a copy of the property’s most recent utility bill; and • a citation of any court record relating to the applicant’s ownership of the property, if available"
+     }
+    ]
+   ]
+  },
+  {
+   "id": 13,
+   "source": "hand",
+   "question": "My house burned down. Can I get a property tax exemption?",
+   "needs": [
+    [
+     {
+      "file": "property-tax-exemptions-96-1740.pdf",
+      "page": 10,
+      "text": "completely destroyed by a fire; • was a habitable dwelling immediately before the date of the fire; and • remains uninhabitable for at least 30 days after the date the fire occur"
+     },
+     {
+      "file": "property-tax-exemptions-96-1740.pdf",
+      "page": 24,
+      "text": "completely destroyed by a fire, was a habitable dwelling immediately before the fire, and remains uninhabitable for at least 30 days after the fire"
+     },
+     {
+      "file": "property-tax-basics-96-1425.pdf",
+      "page": 20,
+      "text": "completely destroyed by fire; • is a habitable dwelling immediately before the date the fire occurs; and • remains uninhabitable for at least 30 days after the date the fire occur"
+     }
+    ],
+    [
+     {
+      "file": "property-tax-exemptions-96-1740.pdf",
+      "page": 10,
+      "text": "no later than 180 days after the date of the fire"
+     }
+    ]
+   ]
+  },
+  {
+   "id": 14,
+   "source": "hand",
+   "question": "A tornado damaged my house in a declared disaster area. What exemption can I get and when must I apply?",
+   "needs": [
+    [
+     {
+      "file": "property-tax-exemptions-96-1740.pdf",
+      "page": 9,
+      "text": "at least 15 percent damaged by a disaster in a governor-declared disaster area is eligible for a temporary exemption of a portion of the property’s appraised value"
+     },
+     {
+      "file": "property-tax-basics-96-1425.pdf",
+      "page": 20,
+      "text": "governor-declared disaster area that is at least 15 percent damaged by the disaster is eligible for a temporary property tax exemption"
+     }
+    ],
+    [
+     {
+      "file": "property-tax-exemptions-96-1740.pdf",
+      "page": 9,
+      "text": "no later than 105 days after the governor declares a disaster area"
+     }
+    ]
+   ]
+  },
+  {
+   "id": 15,
+   "source": "hand",
+   "question": "I am living somewhere else for a year for work. Do I lose my homestead exemption?",
+   "needs": [
+    [
+     {
+      "file": "property-tax-exemptions-96-1740.pdf",
+      "page": 8,
+      "text": "does not lose his or her residence homestead exemption if the homeowner does not establish a different principal residence, intends to return and occupy the residence and is temporarily absent for a period of less than two years"
+     },
+     {
+      "file": "property-tax-basics-96-1425.pdf",
+      "page": 16,
+      "text": "If a property owner moves away, the property owner can still receive an exemption if the owner intends to return within two years and does not establish another principal residence"
+     }
+    ]
+   ]
+  },
+  {
+   "id": 16,
+   "source": "hand",
+   "question": "I have a 40 percent VA disability rating. How much is my exemption?",
+   "needs": [
+    [
+     {
+      "file": "property-tax-exemptions-96-1740.pdf",
+      "page": 10,
+      "text": "30-49 percent up to $7,500"
+     },
+     {
+      "file": "property-tax-exemptions-96-1740.pdf",
+      "page": 11,
+      "text": "Disability Rating: 30-49 percent; Exemption Amount Up To: $7,500"
+     },
+     {
+      "file": "property-tax-basics-96-1425.pdf",
+      "page": 18,
+      "text": "Up to:: $7,500; For a Disability Rating of at Least:: 30%; But Less Than:: 50%"
+     }
+    ]
+   ]
+  },
+  {
+   "id": 17,
+   "source": "hand",
+   "question": "I am a 100 percent disabled veteran. Do I have to pay property tax on my home?",
+   "needs": [
+    [
+     {
+      "file": "property-tax-exemptions-96-1740.pdf",
+      "page": 11,
+      "text": "disabled veteran awarded 100 percent disability compensation due to a service-connected disability and a rating of 100 percent disabled or individual unemployability from the United States Department of Veterans Affairs is entitled to an exemption from taxation of the total appraised value of the veteran’s residence homestead"
+     },
+     {
+      "file": "property-tax-exemptions-96-1740.pdf",
+      "page": 26,
+      "text": "100 Percent Disabled Veteran; Tax Code Section: 11.131; Taxing Unit: Cities, Counties, School Districts and Special Districts; Total or Partial: Total; Mandatory or Local Option: Mandatory; Amount: 100 percent of the property’s value."
+     },
+     {
+      "file": "property-tax-basics-96-1425.pdf",
+      "page": 19,
+      "text": "disabled veteran awarded 100 percent disability compensation due to a service-connected disability and a rating of 100 percent disabled or of individual unemployability from the U.S. Department of Veterans Affairs is entitled to an exemption of his or her residence homestead’s total appraised value"
+     }
+    ]
+   ]
+  },
+  {
+   "id": 18,
+   "source": "hand",
+   "question": "How late can a disabled veteran apply for the 100 percent exemption?",
+   "needs": [
+    [
+     {
+      "file": "property-tax-exemptions-96-1740.pdf",
+      "page": 11,
+      "text": "may be filed up to five years after the filing deadline"
+     },
+     {
+      "file": "homestead-exemption-form-50-114.pdf",
+      "page": 3,
+      "text": "under Tax Code Sections 11.131 or 11.132 up to five years after the delinquency date"
+     },
+     {
+      "file": "property-tax-basics-96-1425.pdf",
+      "page": 19,
+      "text": "100 percent disabled veteran residence homestead exemption up to five years after the delinquency date"
+     }
+    ]
+   ]
+  },
+  {
+   "id": 19,
+   "source": "hand",
+   "question": "My husband was over 65 and passed away. Can I keep his homestead exemption?",
+   "needs": [
+    [
+     {
+      "file": "property-tax-exemptions-96-1740.pdf",
+      "page": 8,
+      "text": "surviving spouse may continue to receive the local option residence homestead exemption if the surviving spouse is age 55 or older"
+     },
+     {
+      "file": "homestead-exemption-form-50-114.pdf",
+      "page": 3,
+      "text": "Surviving spouse of person who qualified for the age 65 or older exemption may receive this exemption if the surviving spouse was 55 years of age or older"
+     }
+    ]
+   ]
+  },
+  {
+   "id": 20,
+   "source": "hand",
+   "question": "Will my school taxes be frozen when I turn 65?",
+   "needs": [
+    [
+     {
+      "file": "property-tax-exemptions-96-1740.pdf",
+      "page": 8,
+      "text": "places a tax limitation or ceiling on school district taxes for a property owner who is receiving the age 65 or older or disabled"
+     },
+     {
+      "file": "property-tax-basics-96-1425.pdf",
+      "page": 20,
+      "text": "amount of school district taxes the property owner pays cannot increase as long as he or she owns and lives in the home"
+     }
+    ]
+   ]
+  },
+  {
+   "id": 21,
+   "source": "hand",
+   "question": "I have a tax ceiling. What happens to it if I buy a different house in Texas?",
+   "needs": [
+    [
+     {
+      "file": "property-tax-exemptions-96-1740.pdf",
+      "page": 8,
+      "text": "transfer the percent of tax paid, based on their ceiling, when they purchase another home"
+     },
+     {
+      "file": "property-tax-basics-96-1425.pdf",
+      "page": 20,
+      "text": "may transfer the percentage of school tax paid based on the former home’s school tax ceiling to the new home"
+     }
+    ]
+   ]
+  },
+  {
+   "id": 22,
+   "source": "hand",
+   "question": "If I add a room to my house, does my tax freeze change?",
+   "needs": [
+    [
+     {
+      "file": "property-tax-basics-96-1425.pdf",
+      "page": 20,
+      "text": "tax ceiling increases if a home is improved unless"
+     },
+     {
+      "file": "property-tax-basics-96-1425.pdf",
+      "page": 20,
+      "text": "if a property owner adds a garage or a room to the existing home, the tax ceiling increases"
+     }
+    ]
+   ]
+  },
+  {
+   "id": 23,
+   "source": "hand",
+   "question": "Can I pay my property taxes in installments, and when is each payment due?",
+   "needs": [
+    [
+     {
+      "file": "property-tax-basics-96-1425.pdf",
+      "page": 46,
+      "text": "qualifies for a residence homestead exemption because he or she is disabled, age 65 or older, a disabled veteran or their surviving spouse, the property owner may pay the current taxes on the home in four installments"
+     }
+    ],
+    [
+     {
+      "file": "property-tax-basics-96-1425.pdf",
+      "page": 46,
+      "text": "first installment payment before the Feb. 1 delinquency date and the remaining three payments before April 1, June 1 and Aug. 1"
+     }
+    ]
+   ]
+  },
+  {
+   "id": 24,
+   "source": "hand",
+   "question": "I am 70 and cannot afford my property taxes. Can I put off paying them?",
+   "needs": [
+    [
+     {
+      "file": "property-tax-basics-96-1425.pdf",
+      "page": 46,
+      "text": "homeowner age 65 or older or disabled or an individual qualified for a Tax Code Section 11.22 disabled veteran exemption may defer or postpone paying any property taxes for as long as he or she owns and lives in it"
+     }
+    ],
+    [
+     {
+      "file": "property-tax-basics-96-1425.pdf",
+      "page": 46,
+      "text": "accrues at the rate of 5 percent per year"
+     }
+    ]
+   ]
+  },
+  {
+   "id": 25,
+   "source": "hand",
+   "question": "What happens if I do not pay my property taxes on time?",
+   "needs": [
+    [
+     {
+      "file": "property-tax-basics-96-1425.pdf",
+      "page": 45,
+      "text": "On Feb. 1, penalty and interest charges begin to accumulate"
+     },
+     {
+      "file": "property-tax-basics-96-1425.pdf",
+      "page": 47,
+      "text": "penalty charges may be as high as 12 percent, depending on how long the taxes remain unpaid"
+     }
+    ],
+    [
+     {
+      "file": "property-tax-basics-96-1425.pdf",
+      "page": 47,
+      "text": "Interest accrues at 1 percent per month"
+     }
+    ]
+   ]
+  },
+  {
+   "id": 26,
+   "source": "hand",
+   "question": "When do I have to pay my property taxes?",
+   "needs": [
+    [
+     {
+      "file": "property-tax-basics-96-1425.pdf",
+      "page": 8,
+      "text": "January 31 of the next year Taxes due"
+     },
+     {
+      "file": "property-tax-basics-96-1425.pdf",
+      "page": 45,
+      "text": "typically has until Jan. 31 of the following year to pay the taxes"
+     }
+    ]
+   ]
+  },
+  {
+   "id": 27,
+   "source": "hand",
+   "question": "What evidence shows that my home is valued too high?",
+   "needs": [
+    [
+     {
+      "file": "property-tax-basics-96-1425.pdf",
+      "page": 29,
+      "text": "evidence presented for an over-market valuation protest may be sale prices of comparable properties in the area and other information, such as the property’s condition"
+     }
+    ]
+   ]
+  },
+  {
+   "id": 28,
+   "source": "hand",
+   "question": "Can I see the appraisal district's evidence before my hearing, and is it free?",
+   "needs": [
+    [
+     {
+      "file": "arb-training-manual-96-308.pdf",
+      "page": 34,
+      "text": "At least 14 days before the protest hearing, the chief appraiser will inform owners or their authorized representative of their entitlement to copies of the data, schedules, formulas and all information the chief appraiser will use at their hearing"
+     },
+     {
+      "file": "taxpayer-assistance-pamphlet-96-295.pdf",
+      "page": 1,
+      "text": "At least 14 days before your protest hearing, the appraisal district will mail a copy of this pamphlet; a copy of the adopted ARB hearing procedures; and a statement that you may request a copy of the data, schedules, formulas and any other information the chief appraiser will introduce at your hearing"
+     },
+     {
+      "file": "property-tax-basics-96-1425.pdf",
+      "page": 31,
+      "text": "At least 14 days before a protest hearing, the appraisal district will mail the property owner: • a copy of the Comptroller’s Taxpayer Assistance Pamphlet; • a copy of the ARB procedures; and • a statement that the property owner is entitled to request a copy of the data, schedules, formulas and any other information the chief appraiser will introduce at the hearing"
+     }
+    ],
+    [
+     {
+      "file": "arb-training-manual-96-308.pdf",
+      "page": 34,
+      "text": "may not charge the owners or their authorized representatives for copies regardless of how the copies are prepared, delivered or made available"
+     },
+     {
+      "file": "taxpayer-assistance-pamphlet-96-295.pdf",
+      "page": 2,
+      "text": "must provide copies of documents that you request, at no charge via first class mail or electronically by filing a written request to exchange electronic communications on a form prescribed by the Comptroller for that purpose"
+     }
+    ]
+   ]
+  },
+  {
+   "id": 29,
+   "source": "hand",
+   "question": "Can I attend my protest hearing by phone, and how early must I tell them?",
+   "needs": [
+    [
+     {
+      "file": "arb-training-manual-96-308.pdf",
+      "page": 48,
+      "text": "in person, by telephone conference call, videoconference or by affidavit"
+     },
+     {
+      "file": "taxpayer-assistance-pamphlet-96-295.pdf",
+      "page": 1,
+      "text": "in person, by telephone conference call, videoconference or by filing a written affidavit"
+     }
+    ],
+    [
+     {
+      "file": "arb-training-manual-96-308.pdf",
+      "page": 23,
+      "text": "not later than 10 days before the hearing date"
+     },
+     {
+      "file": "arb-training-manual-96-308.pdf",
+      "page": 29,
+      "text": "at least 10 days before the hearing date"
+     },
+     {
+      "file": "arb-training-manual-96-308.pdf",
+      "page": 104,
+      "text": "not later than the 10th day before the hearing date in writing on the notice of protest or by a written submission"
+     },
+     {
+      "file": "arb-training-manual-96-308.pdf",
+      "page": 109,
+      "text": "at least five days before the hearing date if the property owner does EXHIBIT 30 (CONTINUED) Model Hearing Procedures not have an authorized representative, or 10 days before the hearing date if the property owner has an authorized representative"
+     },
+     {
+      "file": "notice-of-protest-form-50-132.pdf",
+      "page": 2,
+      "text": "at least five days before the hearing, or 10 days before the hearing if you have an authorized representative"
+     },
+     {
+      "file": "notice-of-protest-form-50-132.pdf",
+      "page": 3,
+      "text": "not later than the 10th day before the hearing date (Tax Code Section 41"
+     },
+     {
+      "file": "taxpayer-assistance-pamphlet-96-295.pdf",
+      "page": 1,
+      "text": "written notice at least five days before the hearing, or at least 10 days before the hearing if you have an authorized representative"
+     },
+     {
+      "file": "taxpayer-assistance-pamphlet-96-295.pdf",
+      "page": 1,
+      "text": "at least five days before the hearing, or at least 10 days before the hearing if you have an authorized representative"
+     }
+    ]
+   ]
+  },
+  {
+   "id": 30,
+   "source": "hand",
+   "question": "I missed my protest hearing. Can I get a new one?",
+   "needs": [
+    [
+     {
+      "file": "arb-training-manual-96-308.pdf",
+      "page": 105,
+      "text": "new hearing if the property owner or owner’s agent files, not later than the fourth day after the date the hearing occurred, a written statement with the ARB showing good cause, as defined in Tax Code Section 41"
+     },
+     {
+      "file": "taxpayer-assistance-pamphlet-96-295.pdf",
+      "page": 2,
+      "text": "entitled to a new hearing if you file with the ARB, not later than four days after your hearing date, a written statement showing good cause for failing to appear and request a new hearing"
+     },
+     {
+      "file": "taxpayer-assistance-pamphlet-96-295.pdf",
+      "page": 2,
+      "text": "new hearing if you file with the ARB, not later than four days after your hearing date, a written statement showing good cause for failing to appear and request a new hearing"
+     }
+    ]
+   ]
+  },
+  {
+   "id": 31,
+   "source": "hand",
+   "question": "Can I postpone my protest hearing?",
+   "needs": [
+    [
+     {
+      "file": "arb-training-manual-96-308.pdf",
+      "page": 104,
+      "text": "one postponement of a hearing without showing cause"
+     },
+     {
+      "file": "property-tax-basics-96-1425.pdf",
+      "page": 32,
+      "text": "entitled to one postponement without showing good cause if they have not designated an authorized representative to represent the property owner before the ARB"
+     },
+     {
+      "file": "property-tax-basics-96-1425.pdf",
+      "page": 32,
+      "text": "one postponement without showing good cause if they have not designated an authorized representative to represent the property owner before the ARB"
+     }
+    ]
+   ]
+  },
+  {
+   "id": 32,
+   "source": "hand",
+   "question": "Can I settle with the appraisal district without a hearing?",
+   "needs": [
+    [
+     {
+      "file": "arb-training-manual-96-308.pdf",
+      "page": 34,
+      "text": "must make available and hold informal conferences with property owners who request one in writing with their notice of protest"
+     },
+     {
+      "file": "taxpayer-assistance-pamphlet-96-295.pdf",
+      "page": 1,
+      "text": "must request the informal conference with the appraisal district on either your notice of protest form or in writing before your scheduled hearing date"
+     }
+    ]
+   ]
+  },
+  {
+   "id": 33,
+   "source": "hand",
+   "question": "Can someone else represent me in my protest? What form do I need?",
+   "needs": [
+    [
+     {
+      "file": "property-tax-basics-96-1425.pdf",
+      "page": 32,
+      "text": "must use the Appointment of Agent for Property Tax Matters form"
+     }
+    ],
+    [
+     {
+      "file": "property-tax-basics-96-1425.pdf",
+      "page": 32,
+      "text": "The property owner must sign the authorization"
+     }
+    ]
+   ]
+  },
+  {
+   "id": 34,
+   "source": "hand",
+   "question": "I disagree with the appraisal review board's decision. What can I do?",
+   "needs": [
+    [
+     {
+      "file": "arb-training-manual-96-308.pdf",
+      "page": 97,
+      "text": "right to file an appeal with the district court in the county in which the property is located, or, in certain instances, request regular binding arbitration or appeal to the State Office of Administrative Hearings (SOAH)"
+     },
+     {
+      "file": "taxpayer-assistance-pamphlet-96-295.pdf",
+      "page": 2,
+      "text": "appeal any ARB decision to the state district court in the county in which the property is located. De pending on the facts and property type, you may be able to appeal to the State Office of Administrative Hearings (SOAH) or to regular binding arbitration"
+     },
+     {
+      "file": "property-tax-basics-96-1425.pdf",
+      "page": 38,
+      "text": "right to file an appeal with the district court in the county in which the property is located. In certain instances, a property owner can request binding arbitration or appeal to the State Office of Administrative Hearings (SOAH)"
+     }
+    ]
+   ]
+  },
+  {
+   "id": 35,
+   "source": "hand",
+   "question": "What does it cost to file for regular binding arbitration, and by when?",
+   "needs": [
+    [
+     {
+      "file": "property-tax-basics-96-1425.pdf",
+      "page": 39,
+      "text": "required deposit for RBA ranges from $450 to $1,550"
+     }
+    ],
+    [
+     {
+      "file": "arb-training-manual-96-308.pdf",
+      "page": 98,
+      "text": "Within 60 days of receiving the notice of determination from the ARB, the protesting party must file"
+     },
+     {
+      "file": "property-tax-basics-96-1425.pdf",
+      "page": 39,
+      "text": "file with the Comptroller’s office by the 60th day after receiving notice of the order"
+     }
+    ]
+   ]
+  },
+  {
+   "id": 36,
+   "source": "hand",
+   "question": "How do I appeal to the State Office of Administrative Hearings, and what is the fee?",
+   "needs": [
+    [
+     {
+      "file": "arb-training-manual-96-308.pdf",
+      "page": 99,
+      "text": "not later than the 30th day after the date the property owner receives notice of the order a completed notice of appeal to SOAH"
+     },
+     {
+      "file": "property-tax-basics-96-1425.pdf",
+      "page": 40,
+      "text": "notice of appeal to SOAH with the chief appraiser by the 30th day after"
+     }
+    ],
+    [
+     {
+      "file": "arb-training-manual-96-308.pdf",
+      "page": 99,
+      "text": "$1,500 filing fee"
+     },
+     {
+      "file": "property-tax-basics-96-1425.pdf",
+      "page": 40,
+      "text": "$1,500 deposit"
+     }
+    ]
+   ]
+  },
+  {
+   "id": 37,
+   "source": "hand",
+   "question": "How long do I have to sue the appraisal district in court after the board's order?",
+   "needs": [
+    [
+     {
+      "file": "arb-training-manual-96-308.pdf",
+      "page": 98,
+      "text": "petition for review with the district court no more than 60 days after receiving the notice"
+     },
+     {
+      "file": "property-tax-basics-96-1425.pdf",
+      "page": 38,
+      "text": "petition for review with the district court within 60 days after receiving notice that an ARB has entered its final order or at any time after the hearing but before the 60-day deadline"
+     },
+     {
+      "file": "property-tax-basics-96-1425.pdf",
+      "page": 38,
+      "text": "district court within 60 days after receiving notice that an ARB has entered its final order or at any time after the hearing but before the 60-day deadline"
+     }
+    ]
+   ]
+  },
+  {
+   "id": 38,
+   "source": "hand",
+   "question": "Can a mobile home get a homestead exemption?",
+   "needs": [
+    [
+     {
+      "file": "property-tax-exemptions-96-1740.pdf",
+      "page": 9,
+      "text": "Manufactured homes may qualify for residence homestead exemptions"
+     },
+     {
+      "file": "property-tax-basics-96-1425.pdf",
+      "page": 16,
+      "text": "residence can be a house, condominium or manufactured home"
+     }
+    ],
+    [
+     {
+      "file": "property-tax-exemptions-96-1740.pdf",
+      "page": 9,
+      "text": "must follow detailed provisions concerning a statement of ownership"
+     },
+     {
+      "file": "homestead-exemption-form-50-114.pdf",
+      "page": 3,
+      "text": "statement of ownership showing that the applicant is the manufactured home"
+     }
+    ]
+   ]
+  },
+  {
+   "id": 39,
+   "source": "hand",
+   "question": "How much notice will I get before my protest hearing?",
+   "needs": [
+    [
+     {
+      "file": "taxpayer-assistance-pamphlet-96-295.pdf",
+      "page": 1,
+      "text": "notify you at least 15 days in advance of the date, time and place of your hearing"
+     },
+     {
+      "file": "property-tax-basics-96-1425.pdf",
+      "page": 31,
+      "text": "at least 15 days before the hearing of the hearing date, time, place and subject"
+     }
+    ]
+   ]
+  },
+  {
+   "id": 40,
+   "source": "hand",
+   "question": "What is limited binding arbitration for?",
+   "needs": [
+    [
+     {
+      "file": "arb-training-manual-96-308.pdf",
+      "page": 48,
+      "text": "request arbitration to compel the appraisal district or ARB to comply with specific procedural requirements"
+     },
+     {
+      "file": "taxpayer-assistance-pamphlet-96-295.pdf",
+      "page": 2,
+      "text": "limited binding arbitration (LBA) to compel the ARB or chief appraiser to comply with certain procedural requirements"
+     }
+    ]
+   ]
+  },
+  {
+   "id": 41,
+   "source": "hand",
+   "question": "The protest deadline passed but my home is overvalued by a third. Can it still be corrected?",
+   "needs": [
+    [
+     {
+      "file": "arb-training-manual-96-308.pdf",
+      "page": 91,
+      "text": "correct value of an owner’s residence homestead by more than one-fourth"
+     },
+     {
+      "file": "property-tax-basics-96-1425.pdf",
+      "page": 33,
+      "text": "exceeds the correct appraised value by more than one-fourth for a residence homestead"
+     }
+    ],
+    [
+     {
+      "file": "arb-training-manual-96-308.pdf",
+      "page": 91,
+      "text": "penalty is 10 percent of the taxes due on the new value"
+     },
+     {
+      "file": "property-tax-basics-96-1425.pdf",
+      "page": 33,
+      "text": "10 percent penalty for the late filing"
+     }
+    ]
+   ]
+  },
+  {
+   "id": 42,
+   "source": "hand",
+   "question": "I bought my house in June. Can I get the homestead exemption this year?",
+   "needs": [
+    [
+     {
+      "file": "property-tax-exemptions-96-1740.pdf",
+      "page": 5,
+      "text": "acquires property after Jan. 1 may receive the residence homestead exemption for the applicable portion of that tax year immediately on qualification if the previous owner did not receive the same exemption for the tax year"
+     },
+     {
+      "file": "homestead-exemption-form-50-114.pdf",
+      "page": 3,
+      "text": "acquires property after Jan. 1 may receive the residence homestead exemption for the applicable portion of that tax year immediately on qualification, if the previous owner did not receive the same exemption for the tax year"
+     }
+    ]
+   ]
+  },
+  {
+   "id": 43,
+   "source": "hand",
+   "question": "I am disabled and over 65. Can I get both exemptions?",
+   "needs": [
+    [
+     {
+      "file": "property-tax-exemptions-96-1740.pdf",
+      "page": 8,
+      "text": "may receive both exemptions in the same year, but not from the same taxing units"
+     },
+     {
+      "file": "homestead-exemption-form-50-114.pdf",
+      "page": 3,
+      "text": "may receive both exemptions in the same year, but not from the same taxing units"
+     },
+     {
+      "file": "property-tax-basics-96-1425.pdf",
+      "page": 17,
+      "text": "qualifies for both the age 65 or older and disabled exemptions for a school district, the property owner must choose only one"
+     },
+     {
+      "file": "property-tax-basics-96-1425.pdf",
+      "page": 18,
+      "text": "may receive both optional exemptions in the same year but not from the same taxing units"
+     }
+    ]
+   ]
+  },
+  {
+   "id": 44,
+   "source": "hand",
+   "question": "How much land around my house is covered by the homestead exemption?",
+   "needs": [
+    [
+     {
+      "file": "property-tax-exemptions-96-1740.pdf",
+      "page": 7,
+      "text": "homestead includes up to 20 acres of land and any improvements used for residential purposes"
+     },
+     {
+      "file": "property-tax-exemptions-96-1740.pdf",
+      "page": 7,
+      "text": "up to 20 acres of land and any improvements used for residential purposes"
+     }
+    ]
+   ]
+  },
+  {
+   "id": 45,
+   "source": "hand",
+   "question": "If my exemption is denied, how soon must they tell me and what can I do about it?",
+   "needs": [
+    [
+     {
+      "file": "property-tax-exemptions-96-1740.pdf",
+      "page": 6,
+      "text": "not later than the fifth day after the date the chief appraiser makes the determination"
+     },
+     {
+      "file": "property-tax-basics-96-1425.pdf",
+      "page": 16,
+      "text": "must notify a property owner in writing within five days if they deny or modify an exemption"
+     }
+    ],
+    [
+     {
+      "file": "property-tax-exemptions-96-1740.pdf",
+      "page": 6,
+      "text": "procedures for protesting the modification or denial before the appraisal review board"
+     },
+     {
+      "file": "property-tax-basics-96-1425.pdf",
+      "page": 16,
+      "text": "This notice must explain how the property owner can protest the denial or modification before the ARB"
+     }
+    ]
+   ]
+  },
+  {
+   "id": 46,
+   "source": "hand",
+   "question": "Are solar panels on my house exempt from property tax?",
+   "needs": [
+    [
+     {
+      "file": "property-tax-exemptions-96-1740.pdf",
+      "page": 23,
+      "text": "Type: Solar and wind-powered energy devices; Tax Code Section: 11.27; Summary: Persons who install or construct on real property a solar or wind- powered energy device that is primarily for the production and distribution of energy for on-site use are entitled to exempt the amount of value the device contributes to the property, regardless of whether the person owns the real property on which the device is installed or constructed.."
+     }
+    ]
+   ]
+  },
+  {
+   "id": 47,
+   "source": "hand",
+   "question": "Do I have to apply for the homestead exemption every year?",
+   "needs": [
+    [
+     {
+      "file": "property-tax-exemptions-96-1740.pdf",
+      "page": 17,
+      "text": "Tax Code Section: 11.13; Exemption: Residence Homestead"
+     },
+     {
+      "file": "homestead-exemption-form-50-114.pdf",
+      "page": 3,
+      "text": "does not need to reapply annually, but must reapply if the chief appraiser requires it"
+     },
+     {
+      "file": "property-tax-basics-96-1425.pdf",
+      "page": 15,
+      "text": "does not have to apply for it again unless the chief appraiser requests it or the property owner’s qualifications change"
+     }
+    ]
+   ]
+  },
+  {
+   "id": 48,
+   "source": "hand",
+   "question": "How big a homestead exemption can my city offer?",
+   "needs": [
+    [
+     {
+      "file": "property-tax-exemptions-96-1740.pdf",
+      "page": 7,
+      "text": "residence homestead exemption of up to 20 percent of a property’s appraised value, but not less than $5,000"
+     },
+     {
+      "file": "property-tax-exemptions-96-1740.pdf",
+      "page": 26,
+      "text": "General Residence Homestead; Tax Code Section: 11.13(n); Taxing Unit: Cities, Counties, School Districts or Special Districts; Total or Partial: Partial; Mandatory or Local Option: Local Option; Amount: An amount up to 20 percent of the property’s value, but not less than $5,000."
+     },
+     {
+      "file": "property-tax-basics-96-1425.pdf",
+      "page": 17,
+      "text": "residence homestead exemption of up to 20 percent of a property’s appraised value, but not less than $5,000"
+     }
+    ]
+   ]
+  },
+  {
+   "id": 49,
+   "source": "blind",
+   "question": "I'm over 65. Can my city or county freeze my property taxes too, or is that only for school taxes?",
+   "needs": [
+    [
+     {
+      "file": "property-tax-exemptions-96-1740.pdf",
+      "page": 8,
+      "text": "A county, city or junior college district can offer a tax limitation on homesteads of taxpayers who are disabled or age 65 or older."
+     },
+     {
+      "file": "property-tax-basics-96-1425.pdf",
+      "page": 21,
+      "text": "A county, city or junior college district may freeze or limit a property owner’s taxes by adopting a tax ceiling"
+     }
+    ]
+   ]
+  },
+  {
+   "id": 50,
+   "source": "blind",
+   "question": "If my homestead exemption gets denied, how soon does the appraisal district have to send me a letter about it?",
+   "needs": [
+    [
+     {
+      "file": "property-tax-exemptions-96-1740.pdf",
+      "page": 6,
+      "text": "If the chief appraiser modifies or denies an exemption application, the chief appraiser must deliver a written notice of the modification or denial to the applicant not later than the fifth day after the date the chief appraiser makes the determination."
+     },
+     {
+      "file": "property-tax-basics-96-1425.pdf",
+      "page": 16,
+      "text": "The chief appraiser must notify a property owner in writing within five days if they deny or modify an exemption."
+     }
+    ]
+   ]
+  },
+  {
+   "id": 51,
+   "source": "blind",
+   "question": "My house is in a living trust and I still live in it. Can I get the homestead exemption?",
+   "needs": [
+    [
+     {
+      "file": "property-tax-exemptions-96-1740.pdf",
+      "page": 7,
+      "text": "A residence owned by an individual through an interest in a qualifying beneficial trust and occupied by a trustor or beneficiary of the trust may qualify."
+     },
+     {
+      "file": "property-tax-exemptions-96-1740.pdf",
+      "page": 8,
+      "text": "A residence owned by an individual through an interest in a qualifying beneficial trust and occupied by such individual as a trustor or beneficiary of the trust may qualify."
+     }
+    ]
+   ]
+  },
+  {
+   "id": 52,
+   "source": "blind",
+   "question": "Does a travel trailer I only use for camping trips count as a taxable home for property tax?",
+   "needs": [
+    [
+     {
+      "file": "property-tax-exemptions-96-1740.pdf",
+      "page": 18,
+      "text": "The term structure does not include trailer-type vehicles designed primarily for use as temporary living quarters in connection with recreational, camping, travel or seasonal use.."
+     }
+    ]
+   ]
+  },
+  {
+   "id": 53,
+   "source": "blind",
+   "question": "I inherited my mom's house but the deed is still in her name. Where do I go to put my ownership on record?",
+   "needs": [
+    [
+     {
+      "file": "property-tax-exemptions-96-1740.pdf",
+      "page": 6,
+      "text": "An owner may record their interest in the heir property in the local county clerk’s office where the property is located."
+     }
+    ]
+   ]
+  },
+  {
+   "id": 54,
+   "source": "blind",
+   "question": "A charity gave my husband a house because he was a partially disabled veteran. He passed away and I haven't remarried. Do I get to keep his exemption?",
+   "needs": [
+    [
+     {
+      "file": "property-tax-exemptions-96-1740.pdf",
+      "page": 11,
+      "text": "This exemption extends to the surviving spouse if the surviving spouse has not remarried."
+     },
+     {
+      "file": "homestead-exemption-form-50-114.pdf",
+      "page": 4,
+      "text": "Surviving spouse of a disabled veteran (who qualified for an exemption under Tax Code Section 11.132(b) at the time of his or her death) who has not remarried since the disabled veteran’s death and maintains the property as his or her residence homestead"
+     }
+    ]
+   ]
+  },
+  {
+   "id": 55,
+   "source": "blind",
+   "question": "If I put solar panels on my house in March, can I get the solar exemption this year or did I have to qualify by January 1?",
+   "needs": [
+    [
+     {
+      "file": "property-tax-exemptions-96-1740.pdf",
+      "page": 5,
+      "text": "Property receiving exemptions for freeport, abatement, pollution control, historic or archeological site, solar and wind-powered energy devices, offshore drilling rigs, water conservation initiatives and disabled veterans must qualify on Jan. 1."
+     }
+    ]
+   ]
+  },
+  {
+   "id": 56,
+   "source": "blind",
+   "question": "How much does the homestead exemption take off my home's value for school taxes in Texas?",
+   "needs": [
+    [
+     {
+      "file": "property-tax-exemptions-96-1740.pdf",
+      "page": 7,
+      "text": "Texas law requires school districts to provide a $140,000 exemption on residence homesteads."
+     },
+     {
+      "file": "property-tax-basics-96-1425.pdf",
+      "page": 17,
+      "text": "Texas law requires school districts to offer a $140,000 residence homestead exemption."
+     }
+    ]
+   ]
+  },
+  {
+   "id": 57,
+   "source": "blind",
+   "question": "I own a really old historic house. What has to happen before I can get a historic property tax exemption on it?",
+   "needs": [
+    [
+     {
+      "file": "property-tax-exemptions-96-1740.pdf",
+      "page": 22,
+      "text": "To qualify for the historic or archeological site exemption, a structure must be designated a historic building or archeological site and the taxing unit must vote to grant an exemption."
+     }
+    ]
+   ]
+  },
+  {
+   "id": 58,
+   "source": "blind",
+   "question": "After I turn in my homestead exemption application, how long does the appraisal district have to tell me they need more information?",
+   "needs": [
+    [
+     {
+      "file": "property-tax-exemptions-96-1740.pdf",
+      "page": 6,
+      "text": "If the chief appraiser asks the property owner for more information, the chief appraiser must deliver written notice to the property owner no later than the 30th day after receiving the application."
+     }
+    ]
+   ]
+  },
+  {
+   "id": 59,
+   "source": "blind",
+   "question": "My husband was a veteran who died from an illness caused by toxic exposure, but his VA rating was low. Can I get a full property tax exemption on our home as his widow?",
+   "needs": [
+    [
+     {
+      "file": "property-tax-exemptions-96-1740.pdf",
+      "page": 12,
+      "text": "The surviving spouse of a veteran who died as a result of a qualifying condition or disease, regardless of the veteran’s disability rating at the time of the veteran’s death, is entitled to receive a total property tax exemption of his or her residence homestead if the surviving spouse has not remarried since the veteran’s death."
+     },
+     {
+      "file": "property-tax-basics-96-1425.pdf",
+      "page": 19,
+      "text": "A surviving spouse of a veteran who died as a result of a qualifying condition or disease, regardless of the veteran’s disability rating at the time of the veteran’s death, is entitled to a total property tax exemption of his or her residence homestead."
+     }
+    ]
+   ]
+  },
+  {
+   "id": 60,
+   "source": "blind",
+   "question": "Does my county have to give me a homestead exemption if it charges a flood control or farm road tax, and how much is it?",
+   "needs": [
+    [
+     {
+      "file": "property-tax-exemptions-96-1740.pdf",
+      "page": 7,
+      "text": "Counties are also required to offer a $3,000 exemption if the county collects farm-to-market roads or flood control taxes."
+     },
+     {
+      "file": "property-tax-basics-96-1425.pdf",
+      "page": 17,
+      "text": "Counties must also provide a $3,000 exemption if the county collects farm-to-market roads or flood control taxes."
+     }
+    ]
+   ]
+  },
+  {
+   "id": 61,
+   "source": "blind",
+   "question": "Where can I find free or cheap legal help with a house I inherited from my parents?",
+   "needs": [
+    [
+     {
+      "file": "property-tax-exemptions-96-1740.pdf",
+      "page": 6,
+      "text": "The State Bar of Texas offers a list of individuals and organizations that may provide free or reduced-fee legal assistance at texasbar.com."
+     }
+    ]
+   ]
+  },
+  {
+   "id": 62,
+   "source": "blind",
+   "question": "Besides the school exemption, can my city give me an extra exemption for being over 65, and what's the smallest amount it can be?",
+   "needs": [
+    [
+     {
+      "file": "property-tax-exemptions-96-1740.pdf",
+      "page": 8,
+      "text": "Any taxing unit, including a city, county, school district or special district, has the option of deciding locally to offer a residence homestead exemption for persons age 65 or older or disabled in an amount not less than $3,000; for a school district, this local option exemption is in addition to the mandatory exemption."
+     },
+     {
+      "file": "property-tax-basics-96-1425.pdf",
+      "page": 17,
+      "text": "has the option to decide locally to offer an additional exemption of at least $3,000 for homeowners age 65 or older or disabled"
+     }
+    ]
+   ]
+  },
+  {
+   "id": 63,
+   "source": "blind",
+   "question": "My late husband was a 100% disabled veteran but he died before that full exemption existed. Can I still get it as his widow?",
+   "needs": [
+    [
+     {
+      "file": "property-tax-exemptions-96-1740.pdf",
+      "page": 11,
+      "text": "The 100 percent disabled veteran exemption extends to a surviving spouse who was married to a disabled veteran who qualified or would have qualified for this exemption if it had been in effect at the time of the veteran’s death."
+     },
+     {
+      "file": "property-tax-basics-96-1425.pdf",
+      "page": 19,
+      "text": "The 100 percent disabled veteran exemption extends to a surviving spouse who was married to a disabled veteran who qualified or would have qualified for this exemption if it had been in effect at the time of the veteran’s death."
+     }
+    ]
+   ]
+  },
+  {
+   "id": 64,
+   "source": "blind",
+   "question": "I have the 100% disabled veteran exemption. If I sell the house halfway through the year, do I lose the exemption for the whole year or just the rest of it?",
+   "needs": [
+    [
+     {
+      "file": "property-tax-exemptions-96-1740.pdf",
+      "page": 11,
+      "text": "Likewise, if the property no longer qualifies in a year, the chief appraiser removes that exemption for that portion of the year."
+     }
+    ]
+   ]
+  },
+  {
+   "id": 65,
+   "source": "blind",
+   "question": "My husband died the same year he was turning 65. I'm 57. Can I get his over 65 exemption?",
+   "needs": [
+    [
+     {
+      "file": "property-tax-exemptions-96-1740.pdf",
+      "page": 5,
+      "text": "A surviving spouse age 55 or older may qualify for the deceased spouse’s exemption if the spouse dies in the year that he or she reaches age 65."
+     }
+    ]
+   ]
+  },
+  {
+   "id": 66,
+   "source": "blind",
+   "question": "I became disabled in the middle of this year. Can I get the disabled homestead exemption now or do I have to wait because I wasn't disabled on January 1?",
+   "needs": [
+    [
+     {
+      "file": "property-tax-exemptions-96-1740.pdf",
+      "page": 8,
+      "text": "A homeowner does not have to meet the definition of disabled or age 65 or older on Jan. 1 of the tax year, but may qualify as disabled or age 65 or older at any time during the tax year."
+     },
+     {
+      "file": "arb-training-manual-96-308.pdf",
+      "page": 68,
+      "text": "homeowners who turn 65 or who become disabled during a tax year qualify for the age 65 or older or disabled persons exemption as if the homeowner qualified on Jan. 1"
+     },
+     {
+      "file": "property-tax-exemptions-96-1740.pdf",
+      "page": 5,
+      "text": "who becomes disabled during a tax year, will qualify immediately for those exemptions, as if the homeowner qualified on Jan. 1"
+     }
+    ]
+   ]
+  },
+  {
+   "id": 67,
+   "source": "blind",
+   "question": "Do my school taxes get frozen once I have the over 65 homestead exemption?",
+   "needs": [
+    [
+     {
+      "file": "property-tax-exemptions-96-1740.pdf",
+      "page": 8,
+      "text": "The Tax Code places a tax limitation or ceiling on school district taxes for a property owner who is receiving the age 65 or older or disabled residence homestead exemption."
+     }
+    ]
+   ]
+  },
+  {
+   "id": 68,
+   "source": "blind",
+   "question": "What's the most and the least my city can take off my home's value if it offers its own optional homestead exemption?",
+   "needs": [
+    [
+     {
+      "file": "property-tax-exemptions-96-1740.pdf",
+      "page": 26,
+      "text": "An amount up to 20 percent of the property’s value, but not less than $5,000."
+     },
+     {
+      "file": "property-tax-basics-96-1425.pdf",
+      "page": 17,
+      "text": "residence homestead exemption of up to 20 percent of a property’s appraised value, but not less than $5,000"
+     },
+     {
+      "file": "property-tax-exemptions-96-1740.pdf",
+      "page": 7,
+      "text": "residence homestead exemption of up to 20 percent of a property’s appraised value, but not less than $5,000"
+     }
+    ]
+   ]
+  },
+  {
+   "id": 69,
+   "source": "blind",
+   "question": "I'm going to be working in another state for about 18 months but I plan to move back into my house. Will I lose my homestead exemption?",
+   "needs": [
+    [
+     {
+      "file": "property-tax-exemptions-96-1740.pdf",
+      "page": 8,
+      "text": "A qualified homeowner does not lose his or her residence homestead exemption if the homeowner does not establish a different principal residence, intends to return and occupy the residence and is temporarily absent for a period of less than two years."
+     }
+    ]
+   ]
+  },
+  {
+   "id": 70,
+   "source": "blind",
+   "question": "What are the common reasons a homestead exemption application gets turned down?",
+   "needs": [
+    [
+     {
+      "file": "property-tax-exemptions-96-1740.pdf",
+      "page": 6,
+      "text": "A chief appraiser may deny an application for any number of reasons, including, but not limited to, any of the following: • property owner is not entitled to the exemption; • the property does not qualify for an exemption; • documentation filed with an exemption application does not support the exemption; • exemption is not filed timely; • in the case of age 65 or older and disabled, only one exemption may be claimed per taxing unit; • documentation filed with a request for homestead exemption does not match the property address; or • in the case of a residence, an exemption has already been granted on another property."
+     }
+    ]
+   ]
+  },
+  {
+   "id": 71,
+   "source": "blind",
+   "question": "I live in a house I inherited but my name isn't on the deed. What papers do I need to send in to get the homestead exemption?",
+   "needs": [
+    [
+     {
+      "file": "property-tax-exemptions-96-1740.pdf",
+      "page": 5,
+      "text": "An heir property owner not specifically identified as the residence homestead owner on a deed or other recorded instrument in the county where the property is located must provide: • an affidavit establishing ownership interest in the property; • a copy of the prior property owner’s death certificate; • a copy of the property’s most recent utility bill; and • a citation of any court record relating to the applicant’s ownership of the property, if available."
+     }
+    ]
+   ]
+  },
+  {
+   "id": 72,
+   "source": "blind",
+   "question": "My house burned down this year. What are the requirements to get a property tax break because of the fire?",
+   "needs": [
+    [
+     {
+      "file": "property-tax-exemptions-96-1740.pdf",
+      "page": 10,
+      "text": "Texas Law permits a person to be entitled to an exemption from taxation by a taxing unit of the appraised value of the improvement of a residence homestead that: • is completely destroyed by a fire; • was a habitable dwelling immediately before the date of the fire; and • remains uninhabitable for at least 30 days after the date the fire occurred."
+     },
+     {
+      "file": "property-tax-basics-96-1425.pdf",
+      "page": 20,
+      "text": "A person is entitled to a temporary exemption of the appraised value of an improvement to the person’s residence homestead that: • is completely destroyed by fire; • is a habitable dwelling immediately before the date the fire occurs; and • remains uninhabitable for at least 30 days after the date the fire occurs."
+     }
+    ]
+   ]
+  },
+  {
+   "id": 73,
+   "source": "blind",
+   "question": "What are the main things that decide whether a property tax exemption gets approved?",
+   "needs": [
+    [
+     {
+      "file": "property-tax-exemptions-96-1740.pdf",
+      "page": 4,
+      "text": "Most exemption cases will depend on one or more of the following issues: • the owner’s eligibility; • the property’s qualifications; or • the property’s use."
+     }
+    ]
+   ]
+  },
+  {
+   "id": 74,
+   "source": "blind",
+   "question": "What kinds of property can get the temporary tax exemption after a hurricane or other disaster damages it?",
+   "needs": [
+    [
+     {
+      "file": "property-tax-exemptions-96-1740.pdf",
+      "page": 9,
+      "text": "Qualified property must have sustained physical damage caused by the disaster and includes: • tangible personal property used for income production; • real property improvements; and • certain manufactured homes."
+     }
+    ]
+   ]
+  },
+  {
+   "id": 75,
+   "source": "blind",
+   "question": "What are the possible things the chief appraiser can do with my exemption application after I submit it?",
+   "needs": [
+    [
+     {
+      "file": "property-tax-exemptions-96-1740.pdf",
+      "page": 6,
+      "text": "The chief appraiser is responsible for: • granting an exemption application; • disapproving an exemption application and asking for more information; • modifying an exemption application; or • denying an exemption application."
+     }
+    ]
+   ]
+  },
+  {
+   "id": 76,
+   "source": "blind",
+   "question": "Can the appraisal district come look at the equipment in my shop whenever they want, or does it have to be during business hours?",
+   "needs": [
+    [
+     {
+      "file": "property-tax-basics-96-1425.pdf",
+      "page": 10,
+      "text": "They must make such inspections during normal business hours or at a time agreeable to the business owner."
+     }
+    ]
+   ]
+  },
+  {
+   "id": 77,
+   "source": "blind",
+   "question": "Can our school district raise the tax rate to pay for hurricane damage without letting us vote on it?",
+   "needs": [
+    [
+     {
+      "file": "property-tax-basics-96-1425.pdf",
+      "page": 43,
+      "text": "An election is not required in a school district if it intends a tax rate increase to pay for responses to a natural disaster."
+     }
+    ]
+   ]
+  },
+  {
+   "id": 78,
+   "source": "blind",
+   "question": "I'm closing my store and want to have a going out of business sale. Do I need a permit, and who do I get it from?",
+   "needs": [
+    [
+     {
+      "file": "property-tax-basics-96-1425.pdf",
+      "page": 44,
+      "text": "If a property owner conducts a going-out-of-business sale, he or she must request a permit from the appraisal district."
+     }
+    ]
+   ]
+  },
+  {
+   "id": 79,
+   "source": "blind",
+   "question": "I'm 67 and disabled. Can I get both the over 65 and the disability exemption on my school taxes?",
+   "needs": [
+    [
+     {
+      "file": "property-tax-basics-96-1425.pdf",
+      "page": 17,
+      "text": "If a property owner qualifies for both the age 65 or older and disabled exemptions for a school district, the property owner must choose only one."
+     }
+    ]
+   ]
+  },
+  {
+   "id": 80,
+   "source": "blind",
+   "question": "How long do I have to appeal to the State Office of Administrative Hearings after I get the review board's decision, and who do I file it with?",
+   "needs": [
+    [
+     {
+      "file": "property-tax-basics-96-1425.pdf",
+      "page": 40,
+      "text": "To appeal an ARB order to SOAH, the property owner must file a completed notice of appeal to SOAH with the chief appraiser by the 30th day after the date the property owner receives notice of the order."
+     },
+     {
+      "file": "arb-training-manual-96-308.pdf",
+      "page": 99,
+      "text": "a property owner must file with the chief appraiser not later than the 30th day after the date the property owner receives notice of the order a completed notice of appeal to SOAH"
+     }
+    ]
+   ]
+  },
+  {
+   "id": 81,
+   "source": "blind",
+   "question": "If my city puts its proposed tax rate in the newspaper, does it also have to post it on its website?",
+   "needs": [
+    [
+     {
+      "file": "property-tax-basics-96-1425.pdf",
+      "page": 42,
+      "text": "When published it must also be placed on the homepage of the taxing unit’s website."
+     }
+    ]
+   ]
+  },
+  {
+   "id": 82,
+   "source": "blind",
+   "question": "What should I focus on when I'm talking to the review board at my property tax protest hearing?",
+   "needs": [
+    [
+     {
+      "file": "property-tax-basics-96-1425.pdf",
+      "page": 35,
+      "text": "The property owner should focus on the property appraisal details or other protested concerns."
+     }
+    ]
+   ]
+  },
+  {
+   "id": 83,
+   "source": "blind",
+   "question": "Who picks the people who sit on the appraisal review board in my county?",
+   "needs": [
+    [
+     {
+      "file": "property-tax-basics-96-1425.pdf",
+      "page": 26,
+      "text": "The local administrative judge appoints ARB members in less populous counties and the appraisal district board of directors appoints ARB members in populous counties."
+     },
+     {
+      "file": "property-tax-basics-96-1425.pdf",
+      "page": 5,
+      "text": "The local administrative district judge appoints ARB members in a less populous county."
+     }
+    ]
+   ]
+  },
+  {
+   "id": 84,
+   "source": "blind",
+   "question": "What will I get in the mail from the appraisal review board once they decide my protest?",
+   "needs": [
+    [
+     {
+      "file": "property-tax-basics-96-1425.pdf",
+      "page": 38,
+      "text": "Once the ARB rules on the protest, it will send the property owner a written order and a copy of the Comptroller’s ARB survey by certified mail."
+     },
+     {
+      "file": "taxpayer-assistance-pamphlet-96-295.pdf",
+      "page": 2,
+      "text": "After the ARB rules on your protest, it will send a written order by certified mail."
+     },
+     {
+      "file": "arb-training-manual-96-308.pdf",
+      "page": 97,
+      "text": "Once the ARB sends the property owner a written order and a copy of the Comptroller’s ARB survey by certified mail"
+     }
+    ]
+   ]
+  },
+  {
+   "id": 85,
+   "source": "blind",
+   "question": "If I put off paying my property taxes with the over 65 deferral, how much interest will I be charged?",
+   "needs": [
+    [
+     {
+      "file": "property-tax-basics-96-1425.pdf",
+      "page": 46,
+      "text": "Interest on the amount due accrues at the rate of 5 percent per year."
+     }
+    ]
+   ]
+  },
+  {
+   "id": 86,
+   "source": "blind",
+   "question": "I sent a certified letter saying the appraisal review board didn't follow its own procedures on my protest. How long do they have to answer me?",
+   "needs": [
+    [
+     {
+      "file": "property-tax-basics-96-1425.pdf",
+      "page": 37,
+      "text": "The ARB chair or chief appraiser has 10 days to deliver a written statement to the property owner confirming they will comply with the procedural requirement or cure a failure to comply with the requirement."
+     },
+     {
+      "file": "arb-training-manual-96-308.pdf",
+      "page": 51,
+      "text": "The ARB chair or chief appraiser then has 10 days to deliver a written statement confirming they will comply with the procedural requirement or cure a failure to comply."
+     }
+    ]
+   ]
+  },
+  {
+   "id": 87,
+   "source": "blind",
+   "question": "A bad storm damaged my house but the governor never declared our area a disaster. Can I still get the temporary disaster exemption?",
+   "needs": [
+    [
+     {
+      "file": "property-tax-basics-96-1425.pdf",
+      "page": 30,
+      "text": "• be in an area that the governor declared to be a disaster area following a disaster; and"
+     },
+     {
+      "file": "property-tax-basics-96-1425.pdf",
+      "page": 20,
+      "text": "Property located in a governor-declared disaster area that is at least 15 percent damaged by the disaster is eligible for a temporary property tax exemption"
+     },
+     {
+      "file": "property-tax-exemptions-96-1740.pdf",
+      "page": 9,
+      "text": "at least 15 percent damaged by a disaster in a governor-declared disaster area is eligible for a temporary exemption"
+     },
+     {
+      "file": "property-tax-exemptions-96-1740.pdf",
+      "page": 24,
+      "text": "located in a governor-declared disaster area, may exempt a percentage"
+     }
+    ]
+   ]
+  },
+  {
+   "id": 88,
+   "source": "blind",
+   "question": "If they turn down my application for ag valuation, does the letter have to tell me why and how to fight it?",
+   "needs": [
+    [
+     {
+      "file": "property-tax-basics-96-1425.pdf",
+      "page": 24,
+      "text": "This notice must explain how the property owner can protest to the ARB and provide a full explanation of the reasons for the denial."
+     }
+    ]
+   ]
+  },
+  {
+   "id": 89,
+   "source": "blind",
+   "question": "I'm over 65 with frozen school taxes and I'm buying a different house. How do they work out the percentage that carries over to the new one?",
+   "needs": [
+    [
+     {
+      "file": "property-tax-basics-96-1425.pdf",
+      "page": 20,
+      "text": "For example, if the property owner currently has a tax ceiling of $100 but would pay $400 in school district taxes without the tax ceiling, the percentage of tax paid is 25 percent."
+     }
+    ]
+   ]
+  },
+  {
+   "id": 90,
+   "source": "blind",
+   "question": "If the appraisal district changes the exemption I applied for instead of approving it as is, do they have to tell me in writing and how fast?",
+   "needs": [
+    [
+     {
+      "file": "property-tax-exemptions-96-1740.pdf",
+      "page": 6,
+      "text": "If the chief appraiser modifies or denies an exemption application, the chief appraiser must deliver a written notice of the modification or denial to the applicant not later than the fifth day after the date the chief appraiser makes the determination."
+     },
+     {
+      "file": "property-tax-basics-96-1425.pdf",
+      "page": 16,
+      "text": "The chief appraiser must notify a property owner in writing within five days if they deny or modify an exemption."
+     }
+    ]
+   ]
+  },
+  {
+   "id": 91,
+   "source": "blind",
+   "question": "I'm 70 and want to put my house in a trust but keep living there. Will I lose my school tax freeze?",
+   "needs": [
+    [
+     {
+      "file": "property-tax-basics-96-1425.pdf",
+      "page": 20,
+      "text": "The tax ceiling cannot expire if the home is made uninhabitable or if the property owner transfers the interest to a trust and continues to live in the home as his or her residence homestead."
+     }
+    ]
+   ]
+  },
+  {
+   "id": 92,
+   "source": "blind",
+   "question": "Does the appraisal district's property list have to show my name and address along with my house?",
+   "needs": [
+    [
+     {
+      "file": "property-tax-basics-96-1425.pdf",
+      "page": 9,
+      "text": "Each property’s listing must contain a property description and the owner’s name and address."
+     }
+    ]
+   ]
+  },
+  {
+   "id": 93,
+   "source": "blind",
+   "question": "I'm taking my appraisal fight to district court. Can I just pay the same amount of tax as last year while the case is going on?",
+   "needs": [
+    [
+     {
+      "file": "property-tax-basics-96-1425.pdf",
+      "page": 45,
+      "text": "• the amount of taxes imposed on the property in the preceding year."
+     }
+    ]
+   ]
+  },
+  {
+   "id": 94,
+   "source": "blind",
+   "question": "Do I have to reapply for the ag valuation on my land every year?",
+   "needs": [
+    [
+     {
+      "file": "property-tax-basics-96-1425.pdf",
+      "page": 24,
+      "text": "Once a property owner receives an agricultural appraisal, the property owner does not have to apply again in succeeding years unless qualifications change or ownership changes."
+     }
+    ]
+   ]
+  },
+  {
+   "id": 95,
+   "source": "blind",
+   "question": "The no new revenue rate is just a calculation, so what actually determines the tax rate my city ends up charging?",
+   "needs": [
+    [
+     {
+      "file": "property-tax-basics-96-1425.pdf",
+      "page": 42,
+      "text": "The actual tax rate depends on the budget adopted by the governing body."
+     }
+    ]
+   ]
+  },
+  {
+   "id": 96,
+   "source": "blind",
+   "question": "How much does my property have to be worth before I can appeal the review board's decision to the State Office of Administrative Hearings?",
+   "needs": [
+    [
+     {
+      "file": "property-tax-basics-96-1425.pdf",
+      "page": 40,
+      "text": "Property owners also may appeal ARB determinations of property with a value that exceeds $1 million to SOAH."
+     },
+     {
+      "file": "taxpayer-assistance-pamphlet-96-295.pdf",
+      "page": 2,
+      "text": "De pending on the facts and property type, you may be able to appeal to the State Office of Administrative Hearings (SOAH) or to regular binding arbitration."
+     }
+    ]
+   ]
+  },
+  {
+   "id": 97,
+   "source": "blind",
+   "question": "If I say no to the appraisal district's settlement offer, do I still get a hearing on my protest?",
+   "needs": [
+    [
+     {
+      "file": "property-tax-basics-96-1425.pdf",
+      "page": 28,
+      "text": "If the property owner rejects a settlement offer, the ARB must hear and determine the protest."
+     }
+    ]
+   ]
+  },
+  {
+   "id": 98,
+   "source": "blind",
+   "question": "I filed a protest and the appraisal review board isn't following the required procedures. Is there a way to force them to?",
+   "needs": [
+    [
+     {
+      "file": "property-tax-basics-96-1425.pdf",
+      "page": 36,
+      "text": "A property owner who has filed a notice of protest and believes that the ARB or chief appraiser failed to comply with procedural requirements can request limited binding arbitration (LBA) to compel the ARB or chief appraiser to comply with those procedural requirements."
+     }
+    ]
+   ]
+  },
+  {
+   "id": 99,
+   "source": "blind",
+   "question": "If the county takes me to court over unpaid property taxes, can they add the court costs to what I owe?",
+   "needs": [
+    [
+     {
+      "file": "property-tax-basics-96-1425.pdf",
+      "page": 48,
+      "text": "The collector can add court costs and other expenses to the delinquent tax bill."
+     }
+    ]
+   ]
+  },
+  {
+   "id": 100,
+   "source": "blind",
+   "question": "What time of year does the appraisal district work on home values and go through exemption applications?",
+   "needs": [
+    [
+     {
+      "file": "property-tax-basics-96-1425.pdf",
+      "page": 8,
+      "text": "January 1-April 30 Appraisal districts complete appraisals and process applications for exemptions."
+     },
+     {
+      "file": "property-tax-basics-96-1425.pdf",
+      "page": 7,
+      "text": "Appraisal districts appraise property and process exemption applications"
+     }
+    ]
+   ]
+  },
+  {
+   "id": 101,
+   "source": "blind",
+   "question": "The appraisal district said it used the cost approach to value my house. What does that mean?",
+   "needs": [
+    [
+     {
+      "file": "property-tax-basics-96-1425.pdf",
+      "page": 11,
+      "text": "The cost approach is based on the cost of replacing the building (improvement) with one of equal utility."
+     }
+    ]
+   ]
+  },
+  {
+   "id": 102,
+   "source": "blind",
+   "question": "Does a city collect more property tax in total just because home values went up, or only when it spends more?",
+   "needs": [
+    [
+     {
+      "file": "property-tax-basics-96-1425.pdf",
+      "page": 41,
+      "text": "Total taxes collected increase only when government spending increases, but Texas law gives taxpayers a voice in decisions affecting property tax rates."
+     }
+    ]
+   ]
+  },
+  {
+   "id": 103,
+   "source": "blind",
+   "question": "Can a review board member talk with me about my house before my protest hearing?",
+   "needs": [
+    [
+     {
+      "file": "property-tax-basics-96-1425.pdf",
+      "page": 34,
+      "text": "ARB members must not communicate with the property owner or others about a property under protest outside of the hearing."
+     }
+    ]
+   ]
+  },
+  {
+   "id": 104,
+   "source": "blind",
+   "question": "What happens if I miss the deadline to apply for a property tax exemption on my home?",
+   "needs": [
+    [
+     {
+      "file": "property-tax-basics-96-1425.pdf",
+      "page": 15,
+      "text": "If a property owner fails to file a required application on time, the property owner usually forfeits the right to the exemption unless other application provisions exist in law."
+     },
+     {
+      "file": "arb-training-manual-96-308.pdf",
+      "page": 68,
+      "text": "If a property owner fails to file a required application on time, he or she usually forfeits the right to the exemption."
+     },
+     {
+      "file": "property-tax-exemptions-96-1740.pdf",
+      "page": 4,
+      "text": "If a property owner fails to file a required application on time, the owner usually forfeits the right to the exemption for that tax year unless the law provides late application provisions."
+     }
+    ]
+   ]
+  },
+  {
+   "id": 105,
+   "source": "blind",
+   "question": "If I accept the settlement offer the appraisal district made on my online protest, what do they have to do next?",
+   "needs": [
+    [
+     {
+      "file": "property-tax-basics-96-1425.pdf",
+      "page": 28,
+      "text": "If the property owner accepts the appraisal district’s settlement offer, the chief appraiser must enter the settlement in the appraisal records."
+     }
+    ]
+   ]
+  },
+  {
+   "id": 106,
+   "source": "blind",
+   "question": "Is it the state legislature that decides how much my property taxes are?",
+   "needs": [
+    [
+     {
+      "file": "property-tax-basics-96-1425.pdf",
+      "page": 14,
+      "text": "The Texas Legislature does not set the amount of your local taxes."
+     }
+    ]
+   ]
+  },
+  {
+   "id": 107,
+   "source": "blind",
+   "question": "I asked for binding arbitration on my home's value. What happens if the appraisal district and I can't settle within 45 days?",
+   "needs": [
+    [
+     {
+      "file": "property-tax-basics-96-1425.pdf",
+      "page": 39,
+      "text": "If the parties do not settle by the end of the 45-day period, the Comptroller’s office appoints an eligible arbitrator from the Comptroller’s registry."
+     },
+     {
+      "file": "arb-training-manual-96-308.pdf",
+      "page": 99,
+      "text": "If the parties do not reach a settlement by the end of the 45-day period, the Comptroller’s office appoints an eligible arbitrator from the Comptroller’s registry."
+     }
+    ]
+   ]
+  },
+  {
+   "id": 108,
+   "source": "blind",
+   "question": "Is it a crime for a review board member to discuss my protest with the appraisal district staff behind my back?",
+   "needs": [
+    [
+     {
+      "file": "property-tax-basics-96-1425.pdf",
+      "page": 34,
+      "text": "An ARB member who communicates on specific evidence, argument, facts or the merits of a protest with the chief appraiser, appraisal district staff, or a member of the appraisal district board of directors outside the hearing commits a Class A misdemeanor."
+     }
+    ]
+   ]
+  },
+  {
+   "id": 109,
+   "source": "blind",
+   "question": "Do cities and counties have other money coming in besides property taxes?",
+   "needs": [
+    [
+     {
+      "file": "property-tax-basics-96-1425.pdf",
+      "page": 6,
+      "text": "Some taxing units have access to other revenue sources, such as a local sales tax."
+     }
+    ]
+   ]
+  },
+  {
+   "id": 110,
+   "source": "blind",
+   "question": "Can I go to the appraisal district's board meetings and ask to see their records?",
+   "needs": [
+    [
+     {
+      "file": "property-tax-basics-96-1425.pdf",
+      "page": 9,
+      "text": "Meetings are generally open to the public and information generated by the appraisal district is, in most cases, also available."
+     }
+    ]
+   ]
+  },
+  {
+   "id": 111,
+   "source": "blind",
+   "question": "I'm suing over the review board's decision on my property. How much of my tax bill do I have to pay while I wait?",
+   "needs": [
+    [
+     {
+      "file": "property-tax-basics-96-1425.pdf",
+      "page": 45,
+      "text": "If a property owner is appealing an ARB order to district court, the property owner must pay: • the amount not in dispute; • the amount due based on the ARB order; or • the amount of taxes imposed on the property in the preceding year."
+     }
+    ]
+   ]
+  },
+  {
+   "id": 112,
+   "source": "blind",
+   "question": "I can't pay my whole property tax bill at once. What payment options might my local tax office offer?",
+   "needs": [
+    [
+     {
+      "file": "property-tax-basics-96-1425.pdf",
+      "page": 47,
+      "text": "Check with the tax collector on payment options that may be available on a local option basis, such as: • discounts, if the property owner pays taxes early; • split payment of taxes, allowing the property owner to pay half the taxes by Nov. 30 or, if the assessor mailed tax bills after Nov. 30, the property owner must pay the first half before the first day of the next month following the first full calendar month after tax bills are mailed and the remainder by June 30 without a penalty; • partial payment of the taxes; • escrow agreements for a special year-round account; and • work contracts, instead of paying taxes, for certain taxpayers doing specific duties."
+     }
+    ]
+   ]
+  },
+  {
+   "id": 113,
+   "source": "blind",
+   "question": "Besides the value of my house, what else can I protest to the appraisal review board?",
+   "needs": [
+    [
+     {
+      "file": "property-tax-basics-96-1425.pdf",
+      "page": 28,
+      "text": "A property owner can protest any of the following: • the property’s value; • unequal appraisal; • denial of exemptions; • denial of circuit breaker limitation on appraised value for qualified real property; • denial or modification of a temporary disaster exemption or a damage assessment rating; • denial or change of special appraisal; • incorrect appraised value and allocation of value of a structure, archaeological site and land necessary for access under a historic site exemption; • errors in the appraisal record; • failure to provide notice; or • any other adverse action of the appraisal district, chief appraiser or ARB."
+     },
+     {
+      "file": "taxpayer-assistance-pamphlet-96-295.pdf",
+      "page": 1,
+      "text": "You may protest your property’s value in the following situations: • the value the appraisal district placed on your property is too high and/or your property is unequally appraised; • the appraisal district denied a special appraisal, such as open-space land, or incorrectly denied or modified your exemption application; • the appraisal district failed to provide you with required notices; • the appraisal district denied the circuit breaker limitation on appraised value for non-homestead real property; or • other matters prescribed by Tax Code Section 41.41(a)."
+     }
+    ]
+   ]
+  },
+  {
+   "id": 114,
+   "source": "blind",
+   "question": "If I protest that my house is appraised unfairly compared to others, what does the appraisal district have to prove to beat me?",
+   "needs": [
+    [
+     {
+      "file": "property-tax-basics-96-1425.pdf",
+      "page": 29,
+      "text": "ARBs must determine an unequal appraisal protest in the property owner’s favor unless the appraisal district establishes that the appraisal ratio of the property subject to the protest is equal to or less than the median level of appraisal of a: • reasonable and representative sample of other properties; • sample of properties consisting of a reasonable number of comparable other properties; or • reasonable number of comparable properties appropriately adjusted."
+     },
+     {
+      "file": "arb-training-manual-96-308.pdf",
+      "page": 66,
+      "text": "The ARB must determine an unequal appraisal protest in the property owner’s favor unless the appraisal district establishes that the property’s appraisal ratio subject to the protest is equal to or less than the median level of appraisal of a: • reasonable and representative sample of other properties; • sample of properties consisting of a reasonable number of comparable other properties; or • reasonable number of comparable properties appropriately adjusted."
+     }
+    ]
+   ]
+  },
+  {
+   "id": 115,
+   "source": "blind",
+   "question": "When I protest that my value is unequal to similar houses, what questions will the review board ask about the comparable homes I picked?",
+   "needs": [
+    [
+     {
+      "file": "property-tax-basics-96-1425.pdf",
+      "page": 29,
+      "text": "The determination of an unequal appraisal protest generally focuses on three key issues: • Is the number of properties selected for the sample reasonable? • Are each of the properties in the sample comparable to the subject property? • Was each comparable property’s value appropriately adjusted by reference to the subject property?"
+     }
+    ]
+   ]
+  },
+  {
+   "id": 116,
+   "source": "blind",
+   "question": "I lost my protest. Which properties are allowed to use regular binding arbitration instead of going to court, and is there a value limit?",
+   "needs": [
+    [
+     {
+      "file": "property-tax-basics-96-1425.pdf",
+      "page": 39,
+      "text": "RBA is available only if the property is: • a residence homestead, regardless of value; or • has an appraised value of $5 million or less."
+     }
+    ]
+   ]
+  },
+  {
+   "id": 117,
+   "source": "blind",
+   "question": "I want to use recent home sales to show my house is overvalued. What kind of sales and proof should I bring to the protest?",
+   "needs": [
+    [
+     {
+      "file": "property-tax-basics-96-1425.pdf",
+      "page": 36,
+      "text": "If a property owner decides to use sales information to support a protest, the property owner should: • obtain documents or sworn statements from the person providing the sales information; • use sales of properties similar in size, age, location and construction type; • use recent sales — those occurring as close to Jan. 1 as possible are the best to compare to the property; and • provide photographs of the sold properties."
+     }
+    ]
+   ]
+  },
+  {
+   "id": 118,
+   "source": "blind",
+   "question": "I have a small business. Who is allowed to see the income and expense information I put on my property report to the appraisal district?",
+   "needs": [
+    [
+     {
+      "file": "property-tax-basics-96-1425.pdf",
+      "page": 10,
+      "text": "Confidential information may only be disclosed to: • the person who filed the statement or report and their authorized representative; • the property owner and their authorized representative; • the Comptroller’s office and authorized Comptroller employees; • a taxing unit and its legal representative for delinquent tax collection purposes; • an authorized representative or employee of a taxing unit responsible for auditing, monitoring or reviewing appraisal district operations; • a school district employee or authorized representative involved in preparing a protest of the Comptroller’s SDPVS; and • other specified persons."
+     }
+    ]
+   ]
+  },
+  {
+   "id": 119,
+   "source": "blind",
+   "question": "I missed the protest deadline but my house is appraised way over what it should be. What would keep me from getting a late over appraisal hearing?",
+   "needs": [
+    [
+     {
+      "file": "property-tax-basics-96-1425.pdf",
+      "page": 33,
+      "text": "To be eligible for an over-appraisal hearing: • the property owner must not have had a prior ARB hearing and determination on the dispute; and • the property’s appraised value must not have been established by agreement between the property owner or owner’s authorized representative and the appraisal district."
+     }
+    ]
+   ]
+  },
+  {
+   "id": 120,
+   "source": "blind",
+   "question": "The arbitrator agreed that the appraisal review board didn't follow the rules on my protest. What does the board have to do now?",
+   "needs": [
+    [
+     {
+      "file": "property-tax-basics-96-1425.pdf",
+      "page": 37,
+      "text": "If the arbitrator determines that the ARB or chief appraiser failed to comply with a procedural requirement, the ARB or chief appraiser, as applicable, must: • comply with the procedural requirement; or • if the ARB issued an order of determination following a protest hearing, the ARB must rescind the order and hold a new protest hearing that complies with the procedural requirement."
+     }
+    ]
+   ]
+  },
+  {
+   "id": 121,
+   "source": "blind",
+   "question": "If the different appraisal methods come up with different values for my house, who decides on the final number?",
+   "needs": [
+    [
+     {
+      "file": "arb-training-manual-96-308.pdf",
+      "page": 63,
+      "text": "It is then the appraiser’s responsibility to make a final value decision."
+     }
+    ]
+   ]
+  },
+  {
+   "id": 122,
+   "source": "blind",
+   "question": "How many days do I have to file a lawsuit in district court after I get the review board's order?",
+   "needs": [
+    [
+     {
+      "file": "arb-training-manual-96-308.pdf",
+      "page": 98,
+      "text": "The party initiating the appeal then files a petition for review with the district court no more than 60 days after receiving the notice of the ARB’s order."
+     }
+    ]
+   ]
+  },
+  {
+   "id": 123,
+   "source": "blind",
+   "question": "What date do they look at to decide if I qualify for a property tax exemption for the year?",
+   "needs": [
+    [
+     {
+      "file": "arb-training-manual-96-308.pdf",
+      "page": 68,
+      "text": "With some exceptions, Jan. 1 is the date for determining if a property owner qualifies for a specific exemption."
+     }
+    ]
+   ]
+  },
+  {
+   "id": 124,
+   "source": "blind",
+   "question": "What kinds of mistakes in the appraisal records can I ask the review board to correct after the protest deadline has passed?",
+   "needs": [
+    [
+     {
+      "file": "arb-training-manual-96-308.pdf",
+      "page": 87,
+      "text": "The following information describes the types of corrections: clerical errors, multiple appraisals, nonexistent property and errors in ownership."
+     }
+    ]
+   ]
+  },
+  {
+   "id": 125,
+   "source": "blind",
+   "question": "If I hire a licensed appraiser to help with my protest, do they have to follow any professional standards?",
+   "needs": [
+    [
+     {
+      "file": "arb-training-manual-96-308.pdf",
+      "page": 77,
+      "text": "Occupations Code Section 1103.405 requires that appraisers licensed under TALCA comply with the most current edition of USPAP or other standards provided by rule that are at least as stringent."
+     }
+    ]
+   ]
+  },
+  {
+   "id": 126,
+   "source": "blind",
+   "question": "The chief appraiser can waive the penalty for filing my business property report late. Can they also waive a penalty for fraud?",
+   "needs": [
+    [
+     {
+      "file": "arb-training-manual-96-308.pdf",
+      "page": 72,
+      "text": "While the chief appraiser may waive this penalty, the Tax Code does not provide a similar authorization to waive the penalty for fraud or intent to evade a tax."
+     }
+    ]
+   ]
+  },
+  {
+   "id": 127,
+   "source": "blind",
+   "question": "Where can I read the training manual that appraisal review board members use?",
+   "needs": [
+    [
+     {
+      "file": "arb-training-manual-96-308.pdf",
+      "page": 9,
+      "text": "This training manual and more information about local property taxes are available on the Comptroller’s website at comptroller.texas.gov/taxes/property-tax/."
+     }
+    ]
+   ]
+  },
+  {
+   "id": 128,
+   "source": "blind",
+   "question": "The appraisal district and I agreed there was a mistake in my home's value and what it should be. Is that agreement final?",
+   "needs": [
+    [
+     {
+      "file": "arb-training-manual-96-308.pdf",
+      "page": 92,
+      "text": "An agreement between the property owner or the owner’s authorized representative and the appraisal district is final."
+     },
+     {
+      "file": "arb-training-manual-96-308.pdf",
+      "page": 34,
+      "text": "If the owner’s authorized representative signs the form, the agreement between them and the appraisal district is final."
+     },
+     {
+      "file": "property-tax-basics-96-1425.pdf",
+      "page": 33,
+      "text": "• the property’s appraised value must not have been established by agreement between the property owner or owner’s authorized representative and the appraisal district."
+     }
+    ]
+   ]
+  },
+  {
+   "id": 129,
+   "source": "blind",
+   "question": "If I run out of time at my protest hearing, can the person running it give me more?",
+   "needs": [
+    [
+     {
+      "file": "arb-training-manual-96-308.pdf",
+      "page": 24,
+      "text": "The hearing procedures may give the presiding officer the authority to extend the hearing."
+     }
+    ]
+   ]
+  },
+  {
+   "id": 130,
+   "source": "blind",
+   "question": "How do I know the review board members at my hearing haven't already talked about my case with someone? Do they have to sign anything?",
+   "needs": [
+    [
+     {
+      "file": "arb-training-manual-96-308.pdf",
+      "page": 15,
+      "text": "At each protest hearing, an ARB member must sign an affidavit that the member has not communicated about certain elements of the protest with another person except during the protest hearing."
+     },
+     {
+      "file": "property-tax-basics-96-1425.pdf",
+      "page": 34,
+      "text": "Each ARB member must sign an affidavit stating that he or she has not discussed the case with anyone"
+     }
+    ]
+   ]
+  },
+  {
+   "id": 131,
+   "source": "blind",
+   "question": "I already sent the notice that the review board broke its procedures. How soon and how late can I file the request for limited binding arbitration?",
+   "needs": [
+    [
+     {
+      "file": "arb-training-manual-96-308.pdf",
+      "page": 52,
+      "text": "• The property owner did not file the request earlier than the 11th day or later than the 30th day after the notice required by Tax Code Section 41A.015(b)(1) was delivered to the ARB chair, chief appraiser and TLO."
+     }
+    ]
+   ]
+  },
+  {
+   "id": 132,
+   "source": "blind",
+   "question": "When does the 20 percent appraisal cap on my rental house end if I sell it?",
+   "needs": [
+    [
+     {
+      "file": "arb-training-manual-96-308.pdf",
+      "page": 65,
+      "text": "The limitation expires on Jan. 1 of the tax year following the tax year in which the owner ceases to own the property."
+     }
+    ]
+   ]
+  },
+  {
+   "id": 133,
+   "source": "blind",
+   "question": "The tax records show me as the owner of a house I didn't own on January 1. Does that count as an ownership error?",
+   "needs": [
+    [
+     {
+      "file": "arb-training-manual-96-308.pdf",
+      "page": 87,
+      "text": "An error in ownership is an error in which the property is shown as owned by a person who did not own the property on Jan. 1 of that year."
+     }
+    ]
+   ]
+  },
+  {
+   "id": 134,
+   "source": "blind",
+   "question": "How much stronger does one side's evidence have to be to win a property tax protest hearing?",
+   "needs": [
+    [
+     {
+      "file": "arb-training-manual-96-308.pdf",
+      "page": 80,
+      "text": "Theoretically, if each party’s evidence was placed opposite each other on a set of balance scales, the party whose evidence is heavier – even if only by a very tiny bit – prevails."
+     }
+    ]
+   ]
+  },
+  {
+   "id": 135,
+   "source": "blind",
+   "question": "If my protest hearing is closed to the public because of confidential information, who gets to stay in the room?",
+   "needs": [
+    [
+     {
+      "file": "arb-training-manual-96-308.pdf",
+      "page": 110,
+      "text": "Only the parties to the protest, their witnesses and the ARB members are permitted to stay in the hearing room."
+     }
+    ]
+   ]
+  },
+  {
+   "id": 136,
+   "source": "blind",
+   "question": "Can I protest the productivity value they put on my ag land, or only the market value?",
+   "needs": [
+    [
+     {
+      "file": "arb-training-manual-96-308.pdf",
+      "page": 64,
+      "text": "An owner may protest the chief appraiser’s appraisal, including the market and productivity values."
+     }
+    ]
+   ]
+  },
+  {
+   "id": 137,
+   "source": "blind",
+   "question": "The appraisal district says it delivered my notice but I never saw it. What counts as delivered?",
+   "needs": [
+    [
+     {
+      "file": "arb-training-manual-96-308.pdf",
+      "page": 85,
+      "text": "Delivery in this context means that the appraisal district mailed the notice correctly addressed to the property owner at the last address furnished by the property owner or delivered the notice by another method as permitted in the Tax Code."
+     }
+    ]
+   ]
+  },
+  {
+   "id": 138,
+   "source": "blind",
+   "question": "Is a closed protest hearing run the same way as a regular open one?",
+   "needs": [
+    [
+     {
+      "file": "arb-training-manual-96-308.pdf",
+      "page": 110,
+      "text": "The ARB must follow the same order of proceedings as for hearings open to the public."
+     }
+    ]
+   ]
+  },
+  {
+   "id": 139,
+   "source": "blind",
+   "question": "Is the appraisal review board allowed to look through the appraisal district's records for my protest?",
+   "needs": [
+    [
+     {
+      "file": "arb-training-manual-96-308.pdf",
+      "page": 82,
+      "text": "• inspect the appraisal office’s records or other materials that are not made confidential under the Tax Code."
+     }
+    ]
+   ]
+  },
+  {
+   "id": 140,
+   "source": "blind",
+   "question": "Is there an official state guide on qualifying my land for ag valuation through wildlife management?",
+   "needs": [
+    [
+     {
+      "file": "arb-training-manual-96-308.pdf",
+      "page": 74,
+      "text": "• Guidelines for Qualification of Agricultural Land in Wildlife Management Use; and"
+     },
+     {
+      "file": "property-tax-basics-96-1425.pdf",
+      "page": 23,
+      "text": "• Guidelines for Qualification of Agricultural Land in Wildlife Management Use."
+     }
+    ]
+   ]
+  },
+  {
+   "id": 141,
+   "source": "blind",
+   "question": "Why won't the review board consider it when I say my property taxes are just too high?",
+   "needs": [
+    [
+     {
+      "file": "arb-training-manual-96-308.pdf",
+      "page": 77,
+      "text": "It has no tendency to make any fact in the protest more or less probable and is of no consequence in determining the action."
+     }
+    ]
+   ]
+  },
+  {
+   "id": 142,
+   "source": "blind",
+   "question": "Is there any situation where the review board can set my value higher than what the appraisal district had it at?",
+   "needs": [
+    [
+     {
+      "file": "arb-training-manual-96-308.pdf",
+      "page": 54,
+      "text": "An exception applies if the property owner requests and agrees to a greater value."
+     }
+    ]
+   ]
+  },
+  {
+   "id": 143,
+   "source": "blind",
+   "question": "I'm protesting because the appraisal district never mailed me a notice. Do I have to pay any of my taxes first to keep that protest alive?",
+   "needs": [
+    [
+     {
+      "file": "arb-training-manual-96-308.pdf",
+      "page": 31,
+      "text": "To perfect such a protest, a property owner must pay, before the delinquency date, the amount of taxes due on the portion of the property’s taxable value that is the subject of the protest and that is not in dispute."
+     },
+     {
+      "file": "property-tax-basics-96-1425.pdf",
+      "page": 27,
+      "text": "A property owner must pay the taxes due on the portion of the property that is not subject to dispute before the delinquency date to be entitled to this type of hearing"
+     }
+    ]
+   ]
+  },
+  {
+   "id": 144,
+   "source": "blind",
+   "question": "Does the appraisal district have to let the public know how to file a protest with the review board?",
+   "needs": [
+    [
+     {
+      "file": "arb-training-manual-96-308.pdf",
+      "page": 19,
+      "text": "The chief appraiser must publish notice of the manner in which a property owner can bring a protest before the ARB."
+     }
+    ]
+   ]
+  },
+  {
+   "id": 145,
+   "source": "blind",
+   "question": "If I sign the settlement form at my informal meeting with the appraisal district, does that end my protest?",
+   "needs": [
+    [
+     {
+      "file": "arb-training-manual-96-308.pdf",
+      "page": 34,
+      "text": "By signing this form, the property owner agrees on a settlement with the appraisal district and withdraws the protest."
+     }
+    ]
+   ]
+  },
+  {
+   "id": 146,
+   "source": "blind",
+   "question": "When is the appraisal district required to send me a notice of my property's appraised value?",
+   "needs": [
+    [
+     {
+      "file": "arb-training-manual-96-308.pdf",
+      "page": 19,
+      "text": "This notice is required if any of the following applies: • the property’s appraised value is greater than it was in the preceding year; • the property’s appraised value is greater than the value rendered by the property owner; • the property was not on the appraisal roll in the preceding year; • a property’s exemption or partial exemption approved for the preceding year was canceled or reduced for the current year; • the property was reappraised in the current year; • the ownership changed from the preceding year; • the property owner makes a written request for a notice; • the property qualifies for the circuit breaker limitation on appraised value for non-homestead real property;"
+     }
+    ]
+   ]
+  },
+  {
+   "id": 147,
+   "source": "blind",
+   "question": "What information can I look up about other people's protest hearings in the appraisal district's online database?",
+   "needs": [
+    [
+     {
+      "file": "arb-training-manual-96-308.pdf",
+      "page": 25,
+      "text": "The protest hearing records must include: • members present; • the date and time; • property category and account number; • subject matter; and • the protest determination, including value determinations (when applicable)."
+     }
+    ]
+   ]
+  },
+  {
+   "id": 148,
+   "source": "blind",
+   "question": "The chief appraiser asked me to explain how I came up with the value of my business property. Can that statement be used against me in court?",
+   "needs": [
+    [
+     {
+      "file": "arb-training-manual-96-308.pdf",
+      "page": 72,
+      "text": "The statement is inadmissible in an administrative or judicial proceeding, except to determine the following: • compliance with the Tax Code; • any effort at tax evasion; or • the property owner’s protest before an ARB."
+     }
+    ]
+   ]
+  },
+  {
+   "id": 149,
+   "source": "blind",
+   "question": "There's a lawsuit over the appraised value of a property I owned that year, but I'm not the one who sued. Who is allowed to join a case like that?",
+   "needs": [
+    [
+     {
+      "file": "arb-training-manual-96-308.pdf",
+      "page": 98,
+      "text": "A person may intervene in a property tax appeal to the district court, if the property that is the subject of the appeal was also the subject of a protest hearing and the person: • owned the property at the time during the tax year at issue; • leased the property at any time during the tax year at issue and the person filed the protest that resulted in the issuance of the order under appeal; or • is shown on the appraisal roll as the property owner or as a lessee authorized to file a protest and the person filed the protest that resulted in the issuance of the order under appeal."
+     }
+    ]
+   ]
+  },
+  {
+   "id": 150,
+   "source": "blind",
+   "question": "Who is not allowed to serve on the appraisal review board? Can someone who works for the appraisal district or the city be on it?",
+   "needs": [
+    [
+     {
+      "file": "arb-training-manual-96-308.pdf",
+      "page": 10,
+      "text": "For the most part, ARB members do not need any special qualifications, but they may not serve on the ARB if, at the time of service, they are: • appraisal district board of directors members; • appraisal district officers or employees; • Comptroller’s office employees; or • governing body members or taxing unit employees."
+     }
+    ]
+   ]
+  },
+  {
+   "id": 151,
+   "source": "blind",
+   "question": "Houses like mine are appraised for less than mine is. When does the review board have to rule in my favor on that?",
+   "needs": [
+    [
+     {
+      "file": "property-tax-basics-96-1425.pdf",
+      "page": 29,
+      "text": "ARBs must determine an unequal appraisal protest in the property owner’s favor unless the appraisal district establishes that the appraisal ratio of the property subject to the protest is equal to or less than the median level of appraisal of a: • reasonable and representative sample of other properties; • sample of properties consisting of a reasonable number of comparable other properties; or • reasonable number of comparable properties appropriately adjusted."
+     },
+     {
+      "file": "arb-training-manual-96-308.pdf",
+      "page": 66,
+      "text": "The ARB must determine an unequal appraisal protest in the property owner’s favor unless the appraisal district establishes that the property’s appraisal ratio subject to the protest is equal to or less than the median level of appraisal of a: • reasonable and representative sample of other properties; • sample of properties consisting of a reasonable number of comparable other properties; or • reasonable number of comparable properties appropriately adjusted."
+     }
+    ]
+   ]
+  },
+  {
+   "id": 152,
+   "source": "blind",
+   "question": "I move my work equipment between different counties during the year. How do they decide which one gets to tax it?",
+   "needs": [
+    [
+     {
+      "file": "arb-training-manual-96-308.pdf",
+      "page": 70,
+      "text": "Movable property is taxable in the taxing unit when: • it is located in that taxing unit for more than a temporary period on Jan. 1; • it is temporarily somewhere else on Jan. 1, but is normally located in the taxing unit; • it normally returns to that taxing unit between uses elsewhere; or • the owner resides or maintains a principal place of business in the taxing unit and the property has no other situs under any of the preceding circumstances."
+     }
+    ]
+   ]
+  },
+  {
+   "id": 153,
+   "source": "blind",
+   "question": "How big a stake in a business or property does a review board member need to have before it counts as a substantial interest conflict?",
+   "needs": [
+    [
+     {
+      "file": "arb-training-manual-96-308.pdf",
+      "page": 26,
+      "text": "Substantial interest is defined as the following interest: • in a business, if one owns 10 percent or more of its voting stock or shares, or owns either 10 percent or more or $15,000 or more of its fair market value or received more than 10 percent of one’s gross income from it in the previous year; or • in real property, if one owns $2,500 or more of the property’s fair market value, whether title is legal or equitable."
+     }
+    ]
+   ]
+  },
+  {
+   "id": 154,
+   "source": "blind",
+   "question": "Can my city or school district challenge the appraised value of my house, and what are they allowed to challenge?",
+   "needs": [
+    [
+     {
+      "file": "arb-training-manual-96-308.pdf",
+      "page": 28,
+      "text": "Taxing units cannot dispute a particular property’s appraised value, but they may challenge the following: • a property’s exclusion from the appraisal records for the taxing unit or the district; • a grant in whole or in part of a partial exemption, other than an exemption under Tax Code Section 11.35; • a determination that land qualifies for special appraisal; and • failure to identify a taxing unit in which a property is taxable."
+     }
+    ]
+   ]
+  },
+  {
+   "id": 155,
+   "source": "blind",
+   "question": "Do I really need to read the hearing procedures the review board sends me before my protest?",
+   "needs": [
+    [
+     {
+      "file": "taxpayer-assistance-pamphlet-96-295.pdf",
+      "page": 2,
+      "text": "After you receive the ARB hearing procedures, take time to become thoroughly familiar with them and be prepared to follow them."
+     }
+    ]
+   ]
+  },
+  {
+   "id": 156,
+   "source": "blind",
+   "question": "If I don't agree with the review board's decision, is there anywhere I can appeal besides district court?",
+   "needs": [
+    [
+     {
+      "file": "property-tax-basics-96-1425.pdf",
+      "page": 40,
+      "text": "Property owners also may appeal ARB determinations of property with a value that exceeds $1 million to SOAH."
+     },
+     {
+      "file": "taxpayer-assistance-pamphlet-96-295.pdf",
+      "page": 2,
+      "text": "De pending on the facts and property type, you may be able to appeal to the State Office of Administrative Hearings (SOAH) or to regular binding arbitration."
+     }
+    ]
+   ]
+  },
+  {
+   "id": 157,
+   "source": "blind",
+   "question": "I missed my protest hearing. What counts as a good enough reason to get a new one?",
+   "needs": [
+    [
+     {
+      "file": "taxpayer-assistance-pamphlet-96-295.pdf",
+      "page": 2,
+      "text": "The Tax Code defines good cause as a reason that includes an error or mistake that was not intentional or was not the result of conscious indifference and will not cause undue delay or injury to the person authorized to extend the deadline or grant a rescheduling."
+     },
+     {
+      "file": "property-tax-basics-96-1425.pdf",
+      "page": 32,
+      "text": "The Tax Code defines good cause as a reason that includes an error or mistake that was not intentional or the result of conscious indifference and will not cause undue delay or injury to the person authorized to extend the deadline or grant a rescheduling."
+     }
+    ]
+   ]
+  },
+  {
+   "id": 158,
+   "source": "blind",
+   "question": "Where do I find the online survey about my appraisal review board hearing, and is there one in Spanish?",
+   "needs": [
+    [
+     {
+      "file": "taxpayer-assistance-pamphlet-96-295.pdf",
+      "page": 2,
+      "text": "The online survey is available in English at surveymonkey.com/r/surveyarb and in Spanish at surveymonkey.com/r/Spanishsur veyarb ."
+     }
+    ]
+   ]
+  },
+  {
+   "id": 159,
+   "source": "blind",
+   "question": "I have a complaint about the appraisal district that isn't about my home's value. Who can I send a written complaint to?",
+   "needs": [
+    [
+     {
+      "file": "taxpayer-assistance-pamphlet-96-295.pdf",
+      "page": 2,
+      "text": "A property owner may file a written complaint with the TLO to request resolution of a dispute on a matter that does not relate to property appraisal."
+     }
+    ]
+   ]
+  },
+  {
+   "id": 160,
+   "source": "blind",
+   "question": "What is the appraisal district supposed to mail me before my protest hearing, and how far ahead?",
+   "needs": [
+    [
+     {
+      "file": "taxpayer-assistance-pamphlet-96-295.pdf",
+      "page": 1,
+      "text": "At least 14 days before your protest hearing, the appraisal district will mail a copy of this pamphlet; a copy of the adopted ARB hearing procedures; and a statement that you may request a copy of the data, schedules, formulas and any other information the chief appraiser will introduce at your hearing."
+     }
+    ]
+   ]
+  },
+  {
+   "id": 161,
+   "source": "blind",
+   "question": "I own several rental houses and I'm protesting all of them. Can I get the hearings back to back on the same day?",
+   "needs": [
+    [
+     {
+      "file": "taxpayer-assistance-pamphlet-96-295.pdf",
+      "page": 1,
+      "text": "You may request the ARB schedule hearings on protests to be held consecutively concerning up to 20 designated properties on the same day."
+     },
+     {
+      "file": "arb-training-manual-96-308.pdf",
+      "page": 23,
+      "text": "The ARB must grant a property owner or authorized representative request that the ARB schedule hearings on protests concerning up to 20 designated properties"
+     },
+     {
+      "file": "arb-training-manual-96-308.pdf",
+      "page": 103,
+      "text": "the ARB must schedule consecutive hearings on the same day on protests concerning up to 20 designated properties"
+     }
+    ]
+   ]
+  },
+  {
+   "id": 162,
+   "source": "blind",
+   "question": "Where can I get more copies of the Comptroller's property tax protest pamphlet and sign up for email updates?",
+   "needs": [
+    [
+     {
+      "file": "taxpayer-assistance-pamphlet-96-295.pdf",
+      "page": 2,
+      "text": "For additional copies visit our website: comptroller.texas.gov/taxes/property-tax/ Sign up to receive email updates on the Comptroller topics of your choice at comptroller.texas.gov/subscribe/."
+     }
+    ]
+   ]
+  },
+  {
+   "id": 163,
+   "source": "blind",
+   "question": "Will the review board's decision on my protest come by regular mail or certified mail?",
+   "needs": [
+    [
+     {
+      "file": "property-tax-basics-96-1425.pdf",
+      "page": 38,
+      "text": "Once the ARB rules on the protest, it will send the property owner a written order and a copy of the Comptroller’s ARB survey by certified mail."
+     },
+     {
+      "file": "taxpayer-assistance-pamphlet-96-295.pdf",
+      "page": 2,
+      "text": "After the ARB rules on your protest, it will send a written order by certified mail."
+     }
+    ]
+   ]
+  },
+  {
+   "id": 164,
+   "source": "blind",
+   "question": "Can the state Comptroller investigate my complaint about the appraisal review board?",
+   "needs": [
+    [
+     {
+      "file": "taxpayer-assistance-pamphlet-96-295.pdf",
+      "page": 2,
+      "text": "The Comptroller’s office does not, however, have oversight responsibility over the ARB and has no authority to investigate complaints about the ARB."
+     }
+    ]
+   ]
+  },
+  {
+   "id": 165,
+   "source": "blind",
+   "question": "What other guides does the Comptroller have online if I want to read more about property taxes and protests?",
+   "needs": [
+    [
+     {
+      "file": "taxpayer-assistance-pamphlet-96-295.pdf",
+      "page": 2,
+      "text": "For more information, please see the following web resources: • Appraisal Protests and Appeals; • Appraisal Review Board Manual; • Paying Your Taxes; • Property Tax System Basics; • Taxpayer Bill of Rights; • Texas Property Tax Code; and • Valuing Property."
+     }
+    ]
+   ]
+  },
+  {
+   "id": 166,
+   "source": "blind",
+   "question": "What are the valid reasons for filing a protest on my property's appraisal?",
+   "needs": [
+    [
+     {
+      "file": "property-tax-basics-96-1425.pdf",
+      "page": 28,
+      "text": "A property owner can protest any of the following: • the property’s value; • unequal appraisal; • denial of exemptions; • denial of circuit breaker limitation on appraised value for qualified real property; • denial or modification of a temporary disaster exemption or a damage assessment rating; • denial or change of special appraisal; • incorrect appraised value and allocation of value of a structure, archaeological site and land necessary for access under a historic site exemption; • errors in the appraisal record; • failure to provide notice; or • any other adverse action of the appraisal district, chief appraiser or ARB."
+     },
+     {
+      "file": "taxpayer-assistance-pamphlet-96-295.pdf",
+      "page": 1,
+      "text": "You may protest your property’s value in the following situations: • the value the appraisal district placed on your property is too high and/or your property is unequally appraised; • the appraisal district denied a special appraisal, such as open-space land, or incorrectly denied or modified your exemption application; • the appraisal district failed to provide you with required notices; • the appraisal district denied the circuit breaker limitation on appraised value for non-homestead real property; or • other matters prescribed by Tax Code Section 41.41(a)."
+     }
+    ]
+   ]
+  },
+  {
+   "id": 167,
+   "source": "blind",
+   "question": "Any tips for doing well at my property tax protest hearing?",
+   "needs": [
+    [
+     {
+      "file": "taxpayer-assistance-pamphlet-96-295.pdf",
+      "page": 2,
+      "text": "Observing the following tips can also help in achieving a successful appeal: • Be on time and prepared for your hearing. The ARB may place time limits on hearings. • Stick to the facts and avoid emotional pleas. The ARB has no control over the appraisal district’s operations or budget, tax rates for local taxing units, inflation or local politics; addressing these topics in your presentation wastes time and will not help your case. • Review the ARB hearing procedures. After you receive the ARB hearing procedures, take time to become thoroughly familiar with them and be prepared to follow them. • Present your information in a simple and well-organized manner. You and the appraisal district staff must exchange evidence at or before the hearing. Photographs and other documents are useful. You should take an appropriate number of copies so that each ARB member and the appraisal district representative receives one."
+     }
+    ]
+   ]
+  },
+  {
+   "id": 168,
+   "source": "blind",
+   "question": "My wife was a firefighter who was killed on the job. Do I qualify for a property tax exemption on our home if I haven't remarried?",
+   "needs": [
+    [
+     {
+      "file": "homestead-exemption-form-50-114.pdf",
+      "page": 4,
+      "text": "Surviving spouse of a first responder who is killed or fatally injured in the line of duty who has not remarried since the first responder’s death."
+     },
+     {
+      "file": "homestead-exemption-form-50-114.pdf",
+      "page": 4,
+      "text": "Surviving spouse of a U.S. armed services member who is killed or fatally injured in the line of duty who has not remarried since the service member’s death."
+     },
+     {
+      "file": "property-tax-exemptions-96-1740.pdf",
+      "page": 26,
+      "text": "Surviving Spouse of First Responder Killed or Fatally Injured in the Line of Duty;"
+     }
+    ]
+   ]
+  },
+  {
+   "id": 169,
+   "source": "blind",
+   "question": "The VA pays me at 100% because I can't work, but my actual rating is lower. Do I still qualify for the full disabled veteran exemption on my home?",
+   "needs": [
+    [
+     {
+      "file": "homestead-exemption-form-50-114.pdf",
+      "page": 3,
+      "text": "Property owner who has been awarded a 100 percent disability compensation due to a service-connected disability and a rating of 100 percent disabled or individual unemployability from the U.S. Department of Veterans Affairs or its successor."
+     },
+     {
+      "file": "property-tax-basics-96-1425.pdf",
+      "page": 19,
+      "text": "awarded 100 percent disability compensation due to a service-connected disability and a rating of 100 percent disabled or of individual unemployability"
+     },
+     {
+      "file": "property-tax-exemptions-96-1740.pdf",
+      "page": 11,
+      "text": "awarded 100 percent disability compensation due to a service-connected disability and a rating of 100 percent disabled or individual unemployability"
+     }
+    ]
+   ]
+  },
+  {
+   "id": 170,
+   "source": "blind",
+   "question": "I turn 65 in November. Does the over 65 exemption count for the whole year or only from my birthday on?",
+   "needs": [
+    [
+     {
+      "file": "homestead-exemption-form-50-114.pdf",
+      "page": 3,
+      "text": "This exemption is effective Jan. 1 of the tax year in which the property owner becomes age 65."
+     },
+     {
+      "file": "property-tax-basics-96-1425.pdf",
+      "page": 17,
+      "text": "This exemption applies as of Jan. 1 of the year in which the property owner becomes age 65 or disabled."
+     }
+    ]
+   ]
+  },
+  {
+   "id": 171,
+   "source": "blind",
+   "question": "My husband was a 100% disabled veteran and he passed away. To get his exemption, do I have to still be living in the same house we had when he died?",
+   "needs": [
+    [
+     {
+      "file": "homestead-exemption-form-50-114.pdf",
+      "page": 3,
+      "text": "The property must have been the surviving spouse’s residence homestead at the time of the veteran’s death and remain the surviving spouse’s residence homestead."
+     },
+     {
+      "file": "homestead-exemption-form-50-114.pdf",
+      "page": 3,
+      "text": "The property must have been the surviving spouse’s residence homestead at the time of death and remain the surviving spouse’s residence homestead."
+     }
+    ]
+   ]
+  },
+  {
+   "id": 172,
+   "source": "blind",
+   "question": "The appraisal district asked me for more information on my homestead application. How long do I have to send it before they deny me?",
+   "needs": [
+    [
+     {
+      "file": "homestead-exemption-form-50-114.pdf",
+      "page": 3,
+      "text": "Property owner must comply within 30 days of the request or the chief appraiser will deny the application."
+     }
+    ]
+   ]
+  },
+  {
+   "id": 173,
+   "source": "blind",
+   "question": "My wife and I both own our house. Do we each need to send a copy of our driver's license with the homestead application?",
+   "needs": [
+    [
+     {
+      "file": "homestead-exemption-form-50-114.pdf",
+      "page": 3,
+      "text": "Attach a copy of each property owner’s driver’s license or state-issued personal identification certificate."
+     }
+    ]
+   ]
+  },
+  {
+   "id": 174,
+   "source": "blind",
+   "question": "I live in a mobile home I own. What proof of ownership do I need to send in for the homestead exemption?",
+   "needs": [
+    [
+     {
+      "file": "homestead-exemption-form-50-114.pdf",
+      "page": 3,
+      "text": "Manufactured homeowners must provide: • a copy of the Texas Department of Housing and Community Affairs statement of ownership showing that the applicant is the manufactured home’s owner; • a copy of the sales purchase agreement, other applicable contract or agreement or payment receipt showing that the applicant is the manufactured home’s purchaser; or • a sworn affidavit (see Form 50-114-A) by the applicant indicating that:"
+     }
+    ]
+   ]
+  }
+ ]
+}
