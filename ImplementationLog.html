@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HomeTaxPilot: implementation log</title>
+<style>
+  :root { --ink:#1f2933; --muted:#5f6b7a; --line:#d9dee5; --soft:#f5f7fa; --accent:#1d5fa8; --ok:#1e7b46; --todo:#8a6d1d; }
+  body { font-family: "Segoe UI", system-ui, sans-serif; color:var(--ink); max-width:920px; margin:40px auto; padding:0 20px; line-height:1.55; }
+  h1 { margin-bottom:4px; }
+  h2 { margin-top:40px; padding-top:16px; border-top:1px solid var(--line); }
+  h3 { margin-bottom:6px; }
+  .sub { color:var(--muted); margin-top:0; }
+  table { border-collapse:collapse; width:100%; margin:12px 0; }
+  th, td { border:1px solid var(--line); padding:7px 10px; text-align:left; vertical-align:top; }
+  th { background:var(--soft); }
+  code, pre { font-family: Consolas, "Cascadia Mono", monospace; font-size:0.92em; }
+  pre { background:var(--soft); border:1px solid var(--line); padding:12px; overflow-x:auto; }
+  .done { color:var(--ok); font-weight:600; }
+  .todo { color:var(--todo); }
+  .note { background:#fff8e6; border-left:4px solid #e0b030; padding:8px 12px; }
+</style>
+</head>
+<body>
+
+<h1>HomeTaxPilot: implementation log</h1>
+<p class="sub">Every step we build, what we did, why, and how we checked it. Newest step at the bottom.</p>
+
+<h2>Progress</h2>
+<table>
+  <tr><th>#</th><th>Step</th><th>Status</th><th>Date</th></tr>
+  <tr><td>1</td><td>Set up the project</td><td class="done">Done</td><td>2026-12-18</td></tr>
+  <tr><td>2</td><td>Collect and prepare the documents</td><td class="todo">Not started</td><td></td></tr>
+  <tr><td>3</td><td>Build the basic RAG (Levels 0 to 3)</td><td class="todo">Not started</td><td></td></tr>
+  <tr><td>4</td><td>Improve chunking (Levels 4a to 4f)</td><td class="todo">Not started</td><td></td></tr>
+  <tr><td>5</td><td>Improve search (Levels 5 and 6)</td><td class="todo">Not started</td><td></td></tr>
+  <tr><td>6</td><td>Make answers safe to trust (Levels 7 and 8)</td><td class="todo">Not started</td><td></td></tr>
+  <tr><td>7</td><td>Add memory (Level 9)</td><td class="todo">Not started</td><td></td></tr>
+  <tr><td>8</td><td>Handle tax years (Level 10)</td><td class="todo">Not started</td><td></td></tr>
+  <tr><td>9</td><td>Add the agent and tools (Level 11)</td><td class="todo">Not started</td><td></td></tr>
+  <tr><td>10</td><td>Ask before acting (Level 12)</td><td class="todo">Not started</td><td></td></tr>
+  <tr><td>11</td><td>Make it dependable (Levels 13 and 14)</td><td class="todo">Not started</td><td></td></tr>
+  <tr><td>12</td><td>Build the user interface</td><td class="todo">Not started</td><td></td></tr>
+  <tr><td>13</td><td>Deploy</td><td class="todo">Not started</td><td></td></tr>
+  <tr><td>14</td><td>Run and improve it</td><td class="todo">Not started</td><td></td></tr>
+</table>
+
+<h2>Step 1: Set up the project</h2>
+<p><strong>Goal:</strong> a Python project that has every library we need, can read our PDFs, and can talk to both local models, saved in git.</p>
+
+<h3>1.1 Create the Python project</h3>
+<p>We used <code>uv</code> to make a small project with Python 3.13, then added the folders the plan asks for.</p>
+<pre>uv init --bare --name hometaxpilot --python 3.13
+uv python pin 3.13
+mkdir rag tests</pre>
+<ul>
+  <li><code>pyproject.toml</code>: the project name, Python version and libraries.</li>
+  <li><code>.python-version</code>: pins Python 3.13 for this folder.</li>
+  <li><code>rag/</code>: one file per level will go here.</li>
+  <li><code>tests/</code>: pytest tests.</li>
+</ul>
+
+<h3>1.2 Install the libraries</h3>
+<pre>uv add langgraph chromadb pymupdf ollama
+uv add --dev pytest</pre>
+<table>
+  <tr><th>Library</th><th>Version</th><th>What it does for us</th></tr>
+  <tr><td>langgraph</td><td>1.3.5</td><td>Runs the app as a graph of steps</td></tr>
+  <tr><td>chromadb</td><td>1.5.9</td><td>Stores chunks and their embeddings, and finds similar ones</td></tr>
+  <tr><td>pymupdf</td><td>2.3</td><td>Reads text, fonts and colours from the PDFs</td></tr>
+  <tr><td>ollama</td><td>0.6.5</td><td>Talks to the local models</td></tr>
+  <tr><td>pytest</td><td>9.2.0</td><td>Runs the tests (only needed while building)</td></tr>
+</table>
+<p><code>uv.lock</code> records the exact version of every library, so the project installs the same way on any computer with <code>uv sync</code>.</p>
+
+<h3>1.3 Check that everything works</h3>
+<p>We wrote <code>rag/check_setup.py</code>. It prints PASS or FAIL for each check, with a one-line reason.</p>
+<pre>uv run python rag/check_setup.py</pre>
+<pre>PASS  Python: version 3.13.5
+PASS  Library langgraph: version 1.3.5
+PASS  Library chromadb: version 1.5.9
+PASS  Library pymupdf: version 2.3
+PASS  Library ollama: version 0.6.5
+PASS  Documents: 6 PDFs in docs/2026 (expected 6)
+PASS  Rate spreadsheets: 3 spreadsheets in docs/2026/rates (expected 3)
+PASS  Read a PDF: Exemptions guide has 27 pages, page 1 has 178 characters
+PASS  Ollama server: reachable
+PASS  Model qwen3:4b-instruct: installed
+PASS  Model nomic-embed-text: installed
+PASS  Embeddings: nomic-embed-text returned 768 numbers
+PASS  Answer model: qwen3:4b-instruct replied 'READY'
+PASS  Chroma: stored one vector and found it again
+
+14 of 14 checks passed</pre>
+<p>The models: <code>qwen3:4b-instruct</code> writes answers, and <code>nomic-embed-text</code> makes embeddings (768 numbers per piece of text).</p>
+<p class="note">This computer had only about 1.3 GB of free memory. So the answer model check uses a tiny prompt and unloads the model as soon as it replies (<code>keep_alive=0</code>).</p>
+
+<h3>1.4 Fast tests</h3>
+<p><code>tests/test_setup.py</code> checks the libraries, the documents and the installed models without loading any model.</p>
+<pre>uv run pytest -q
+7 passed in 1.68s</pre>
+
+<h3>1.5 Put the project in git</h3>
+<ul>
+  <li>Repository: <a href="https://github.com/EasyLearnJava/HomeTaxPilot">github.com/EasyLearnJava/HomeTaxPilot</a>, branch <code>main</code>.</li>
+  <li>Commit identity is set for this repository only: <code>R &lt;easylearnjava4u@gmail.com&gt;</code>. The computer's global identity is not used, because Vercel only deploys commits from this identity.</li>
+  <li><code>.gitignore</code> keeps out every <code>.md</code> file (plans and notes stay on this computer), the <code>.venv</code> folder, caches, local Chroma data and secrets.</li>
+  <li>Committed: <code>pyproject.toml</code>, <code>uv.lock</code>, <code>.python-version</code>, <code>.gitignore</code>, <code>rag/check_setup.py</code>, <code>tests/test_setup.py</code>, this log, and the 2026 documents (public Texas Comptroller PDFs and rate spreadsheets, about 7.8 MB).</li>
+</ul>
+
+<h3>Result</h3>
+<p class="done">Step 1 is done: the project installs, reads the PDFs, reaches both models, and is in git.</p>
+
+</body>
+</html>
