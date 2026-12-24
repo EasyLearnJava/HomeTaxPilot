@@ -16,3 +16,8 @@ chroma_db/
 
 # Source documents stay on this computer only
 docs/2026/
+
+# Kept on this computer only
+/rag/
+/tests/
+/ImplementationLog.html
