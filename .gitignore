@@ -13,3 +13,6 @@ chroma_db/
 
 # Secrets
 .env
+
+# Source documents stay on this computer only
+docs/2026/
