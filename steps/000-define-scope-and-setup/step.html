@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Step 000: Set up your computer | HomeTaxPilot</title>
+<link rel="stylesheet" href="../../site.css">
+</head>
+<body class="lesson">
+<header class="side">
+  <div class="side-inner">
+    <a class="brand" href="../../index.html">HomeTaxPilot</a>
+    <nav aria-label="Main">
+      <a href="../../index.html">Home</a>
+      <a href="step.html" aria-current="page">Setup</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <h1>Set up your computer</h1>
+  <p class="lead">Step 000. Install four tools and connect them to your AWS account. You do this once per computer, and it creates nothing that costs money.</p>
+
+  <section id="install-tools">
+    <h2>Task 1: Install the tools</h2>
+    <p>Run each command in a terminal. If it shows the right version, you already have that tool.</p>
+    <div class="table"><table>
+      <thead><tr><th>Tool</th><th>Check it</th><th>You need</th></tr></thead>
+      <tbody>
+      <tr><td><a href="https://git-scm.com/downloads">Git</a></td><td><code>git --version</code></td><td>Any recent version</td></tr>
+      <tr><td><a href="https://www.python.org/downloads/">Python</a></td><td><code>python --version</code></td><td>3.13 or newer</td></tr>
+      <tr><td><a href="https://developer.hashicorp.com/terraform/install">Terraform</a></td><td><code>terraform version</code></td><td>1.10 or newer, 64-bit</td></tr>
+      <tr><td><a href="https://docs.aws.amazon.com/cli/latest/userguide/getting-started-install.html">AWS CLI</a></td><td><code>aws --version</code></td><td>Version 2</td></tr>
+      </tbody>
+    </table></div>
+    <p>On Windows, <code>terraform version</code> should say <code>windows_amd64</code>. If it says <code>windows_386</code>, that is the 32-bit version. Install the AMD64 one.</p>
+    <p>After installing a tool, close the terminal and open a new one before you check it.</p>
+  </section>
+
+  <section id="download-project">
+    <h2>Task 2: Download the project</h2>
+    <p>On Windows, use a short folder like this one. Windows limits how long a file path can be, and Terraform's paths are long.</p>
+<pre><code>git clone https://github.com/EasyLearnJava/HomeTaxPilot.git C:\HomeTaxPilot
+cd C:\HomeTaxPilot</code></pre>
+    <p>On Mac or Linux, any folder is fine.</p>
+  </section>
+
+  <section id="create-user">
+    <h2>Task 3: Create an AWS user</h2>
+    <p>You need an <a href="https://aws.amazon.com/">AWS account</a>. If you already have a user for this project, go to task 4.</p>
+    <ol>
+      <li>Sign in to the <a href="https://console.aws.amazon.com/">AWS website</a> and open <strong>IAM</strong>.</li>
+      <li>Choose <strong>Users</strong>, then <strong>Create user</strong>.</li>
+      <li>Enter a name, such as <code>hometaxpilot-user</code>. It doesn't need access to the AWS website.</li>
+      <li>Choose <strong>Attach policies directly</strong> and select these two:
+        <ul>
+          <li><code>AmazonS3FullAccess</code>, to create and delete buckets.</li>
+          <li><code>ResourceGroupsandTagEditorReadOnlyAccess</code>, to see which step is deployed.</li>
+        </ul>
+      </li>
+      <li>Choose <strong>Next</strong>, then <strong>Create user</strong>.</li>
+    </ol>
+    <p class="warning">Don't create access keys for the account owner (root user). They can do anything in the account.</p>
+  </section>
+
+  <section id="create-key">
+    <h2>Task 4: Create an access key</h2>
+    <ol>
+      <li>In IAM, open the user and choose <strong>Security credentials</strong>.</li>
+      <li>Under <strong>Access keys</strong>, choose <strong>Create access key</strong>.</li>
+      <li>Choose <strong>Command Line Interface (CLI)</strong>, confirm, then choose <strong>Next</strong> and <strong>Create access key</strong>.</li>
+      <li>Keep that page open for task 5. AWS shows the secret key only once.</li>
+    </ol>
+    <p class="warning">Never put a key in the project, a chat or a screenshot. If one is ever exposed, deactivate it in IAM straight away and create a new one.</p>
+  </section>
+
+  <section id="save-key">
+    <h2>Task 5: Save the key on your computer</h2>
+    <p>If this computer already uses another AWS account, stop here first. This command replaces the default keys.</p>
+<pre><code>aws configure</code></pre>
+    <div class="table"><table>
+      <thead><tr><th>It asks for</th><th>Enter</th></tr></thead>
+      <tbody>
+      <tr><td>AWS Access Key ID</td><td>Your access key</td></tr>
+      <tr><td>AWS Secret Access Key</td><td>Your secret key</td></tr>
+      <tr><td>Default region name</td><td><code>us-east-2</code></td></tr>
+      <tr><td>Default output format</td><td><code>json</code></td></tr>
+      </tbody>
+    </table></div>
+    <p>The keys are saved in the <code>.aws</code> folder in your user folder, outside the project. If you downloaded the key as a <code>.csv</code> file, delete it once task 6 works.</p>
+  </section>
+
+  <section id="check-connection">
+    <h2>Task 6: Check the connection</h2>
+<pre><code>aws configure list
+aws sts get-caller-identity</code></pre>
+    <ul>
+      <li>The first command should show your access key, mostly hidden, and the region <code>us-east-2</code>.</li>
+      <li>The second should show your account number and user name. Make sure they are the ones you expect.</li>
+    </ul>
+  </section>
+
+  <section id="ready">
+    <h2>You are ready when</h2>
+    <ul>
+      <li>All four tools show the right version.</li>
+      <li>The project is on your computer, in a short folder if you use Windows.</li>
+      <li><code>aws sts get-caller-identity</code> shows the right account.</li>
+    </ul>
+  </section>
+
+  <section id="problems">
+    <h2>If something goes wrong</h2>
+    <div class="table"><table>
+      <thead><tr><th>You see</th><th>What to do</th></tr></thead>
+      <tbody>
+      <tr><td>Command not found, or not recognized</td><td>Open a new terminal. If it still fails, install the tool again.</td></tr>
+      <tr><td>Unable to locate credentials</td><td>Repeat task 5.</td></tr>
+      <tr><td>InvalidClientTokenId</td><td>The access key is wrong, turned off or deleted. Repeat tasks 4 and 5.</td></tr>
+      <tr><td>SignatureDoesNotMatch</td><td>The secret key was pasted wrongly. Repeat task 5.</td></tr>
+      <tr><td>AccessDenied</td><td>The key works, but the user needs a permission from task 3.</td></tr>
+      <tr><td>The wrong account</td><td>Run <code>aws configure list</code> to see where the keys come from. A setting such as <code>AWS_PROFILE</code> may be replacing them.</td></tr>
+      </tbody>
+    </table></div>
+  </section>
+</main>
+<script src="../../site.js"></script>
+</body>
+</html>

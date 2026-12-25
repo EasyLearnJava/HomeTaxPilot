@@ -1,0 +1,119 @@
+/* Shared by index.html and the lesson pages. Compact on purpose: 14px text and small gaps. */
+:root {
+  --pine: #12372f;
+  --pine-soft: #cfe0d8;
+  --gold: #e3a72f;
+  --page: #f4f7f4;
+  --card: #ffffff;
+  --code: #dce8e1;
+  --ink: #1b2a26;
+  --muted: #4d5f58;
+  --line: #d3ddd6;
+}
+*, *::before, *::after { box-sizing: border-box; }
+body {
+  margin: 0; min-height: 100vh; display: grid; grid-template-columns: 184px minmax(0, 1fr);
+  font: 14px/1.45 "Segoe UI", system-ui, sans-serif; color: var(--ink); background: var(--page);
+}
+
+/* Left navigation */
+.side { background: var(--pine); color: #fff; padding: 20px 10px; }
+.side-inner { position: sticky; top: 20px; }
+.brand { display: block; padding: 0 10px; font-size: 16px; font-weight: 700; color: #fff; text-decoration: none; }
+.side nav { margin-top: 14px; display: grid; gap: 2px; }
+.side nav a { padding: 5px 10px; border-radius: 4px; color: var(--pine-soft); text-decoration: none; }
+.side nav a:hover { background: rgba(255,255,255,.08); color: #fff; }
+.side nav a[aria-current] { background: rgba(255,255,255,.12); color: #fff; font-weight: 600; box-shadow: inset 3px 0 0 var(--gold); }
+
+/* Text */
+main { padding: 22px 32px 32px; max-width: 920px; }
+h1 { margin: 0; font-size: 28px; line-height: 1.2; letter-spacing: -.01em; }
+h2 { margin: 0 0 6px; font-size: 21px; line-height: 1.25; }
+h3 { margin: 0; font-size: 15px; line-height: 1.45; }
+p { margin: 6px 0; }
+main a:not(.button) { color: #0d6250; }
+.lead { margin: 6px 0 12px; color: var(--muted); }
+.button { display: inline-block; padding: 6px 14px; border-radius: 4px; background: var(--pine); color: #fff; font-weight: 600; text-decoration: none; }
+.button:hover { background: #1c5145; }
+a:focus-visible { outline: 3px solid var(--gold); outline-offset: 2px; }
+
+/* Worked example */
+.example { margin-top: 20px; padding: 12px 16px; max-width: 560px; background: var(--card); border: 1px solid var(--line); border-radius: 6px; }
+.example h2 { font-size: 15px; }
+dl { margin: 0; }
+dl div { display: flex; justify-content: space-between; gap: 16px; padding: 5px 0; border-top: 1px solid var(--line); }
+dt { color: var(--muted); }
+dd { margin: 0; font-weight: 600; font-variant-numeric: tabular-nums; white-space: nowrap; }
+dl .total { border-top: 2px solid var(--ink); }
+dl .total dt { color: var(--ink); font-weight: 600; }
+dl .total dd { font-size: 17px; line-height: 1.2; }
+.note { margin: 6px 0 0; font-size: 13px; color: var(--muted); }
+
+/* Roadmap */
+#roadmap { margin-top: 24px; }
+.intro { margin: 0 0 10px; color: var(--muted); }
+.stages { margin: 0; padding: 0; list-style: none; counter-reset: stage; }
+.stages li { position: relative; padding: 0 0 10px 34px; counter-increment: stage; }
+.stages li::before {
+  content: counter(stage); position: absolute; left: 0; top: 0; width: 22px; height: 22px;
+  display: grid; place-items: center; border: 1.5px solid var(--pine); border-radius: 50%;
+  background: var(--page); color: var(--pine); font-weight: 700; font-size: 12px;
+}
+.stages li:not(:last-child)::after { content: ""; position: absolute; left: 10px; top: 22px; bottom: 0; width: 2px; background: var(--line); }
+.stages .now::before { background: var(--gold); border-color: var(--gold); color: var(--ink); }
+.stages h3 span { margin-left: 6px; font-size: 13px; font-weight: 600; color: #7d5606; }
+.stages p { margin: 0; color: var(--muted); }
+
+/* Lesson pages */
+.lesson section { margin-top: 20px; scroll-margin-top: 16px; }
+.lesson ol, .lesson ul { margin: 6px 0; padding-left: 26px; }
+.lesson li { margin: 3px 0; }
+.lesson li ul { margin: 2px 0; }
+code, pre { font-family: Consolas, "Cascadia Mono", monospace; font-size: 13px; }
+code { padding: 1px 4px; border-radius: 2px; background: var(--code); overflow-wrap: anywhere; }
+pre { margin: 6px 0; padding: 7px 12px; border-radius: 4px; background: var(--pine); color: #fff; overflow-x: auto; line-height: 1.5; }
+pre code { padding: 0; background: none; color: inherit; overflow-wrap: normal; }
+.table { margin: 8px 0; border: 1px solid var(--line); border-radius: 6px; background: var(--card); overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; }
+th, td { padding: 4px 12px; text-align: left; vertical-align: top; }
+th { font-size: 13px; color: var(--muted); font-weight: 600; }
+tbody tr { border-top: 1px solid var(--line); }
+td code { white-space: nowrap; }
+.warning { padding: 5px 12px; border-left: 3px solid var(--gold); background: #fbf0d8; }
+
+/* "On this page" list, built by site.js. Only shown when there is room for it. */
+.toc { display: none; }
+
+@media (min-width: 1080px) {
+  .lesson { grid-template-columns: 184px minmax(0, 920px) 210px; }
+  .toc { display: block; padding: 28px 16px 0 0; font-size: 13px; }
+  .toc nav { position: sticky; top: 28px; }
+  .toc p { margin: 0 0 4px; padding-left: 12px; font-weight: 600; }
+  .toc ul { margin: 0; padding: 0; list-style: none; border-left: 2px solid var(--line); }
+  .toc a { display: block; margin-left: -2px; padding: 3px 0 3px 12px; border-left: 2px solid transparent; color: var(--muted); text-decoration: none; }
+  .toc a:hover { color: var(--ink); }
+  .toc a[aria-current] { border-left-color: var(--gold); color: var(--ink); font-weight: 600; }
+}
+
+/* Home page: roadmap and example side by side when there is room */
+@media (min-width: 1000px) {
+  .home main { max-width: 1160px; }
+  .columns { display: grid; grid-template-columns: minmax(0, 1fr) 400px; gap: 36px; align-items: start; margin-top: 24px; }
+  .columns #roadmap, .columns .example { margin-top: 0; }
+}
+
+@media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } }
+
+@media (max-width: 700px) {
+  body { display: block; }
+  .side { padding: 8px 14px; }
+  .side-inner { position: static; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 6px; }
+  .brand { padding: 0; }
+  .side nav { margin: 0; display: flex; }
+  .side nav a { padding: 7px 10px; }
+  .side nav a[aria-current] { box-shadow: inset 0 -3px 0 var(--gold); }
+  main { padding: 16px 14px 24px; }
+  th, td { padding: 4px 8px; }
+  td code { padding: 1px 3px; font-size: 12px; }
+  pre code { white-space: pre-wrap; overflow-wrap: anywhere; }
+}
