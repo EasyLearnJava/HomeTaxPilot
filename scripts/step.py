@@ -125,7 +125,7 @@ def ask_aws(*arguments):
     """Run an AWS CLI command and return its answer, or None if it failed."""
     program = shutil.which("aws")
     if program is None:
-        raise StepError("The AWS CLI is not installed. See the README in step 000.")
+        raise StepError("The AWS CLI is not installed. See step 000.")
     try:
         done = subprocess.run(
             [program, *arguments, "--region", REGION, "--output", "json"],
@@ -140,7 +140,7 @@ def signed_in_account():
     """Return the account number and user, such as ("123456789012", "user/name")."""
     identity = ask_aws("sts", "get-caller-identity")
     if not identity:
-        raise StepError("Can't connect to AWS. Check your internet and sign-in. See the README in step 000.")
+        raise StepError("Can't connect to AWS. Check your internet and sign-in. See step 000.")
     return identity["Account"], identity["Arn"].split(":")[-1]
 
 

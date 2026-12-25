@@ -1,0 +1,85 @@
+/* Lesson player. See player.js for how scenes work. */
+
+.player { container-type: inline-size; margin: 8px 0; border-radius: 8px; background: #0d2a24; color: #eaf3ee; }
+.player:not(.ready) .screen > :not(.captions), .player:not(.ready) .controls { display: none; }  /* No JavaScript: captions only. */
+.player:not(.ready) .captions { padding: 12px 12px 12px 32px; }
+
+.screen { display: grid; gap: 10px; padding: 14px; grid-template-areas: "bars" "stage" "captions" "controls" "code"; }
+.screen > * { min-width: 0; }
+.bars { grid-area: bars; display: flex; gap: 5px; }
+.bars span { flex: 1; height: 3px; border-radius: 2px; background: #2b4d45; transition: background .3s; }
+.bars .on { background: var(--gold); }
+
+/* Moving between scenes */
+.ready [data-show], .ready .captions li { transition: opacity .45s, transform .45s, visibility .45s; }
+.ready .off { opacity: 0; visibility: hidden; transform: translateY(6px); }
+.ready .captions .off { transition: none; }
+
+/* Picture */
+.stage { grid-area: stage; display: grid; min-height: 312px; }
+.stage > * { grid-area: 1 / 1; min-width: 0; }
+.world { display: grid; grid-template-rows: auto 30px 1fr; }
+.box { position: relative; padding: 24px 10px 10px; border: 1.5px solid; border-radius: 8px; }
+.box > .name { position: absolute; top: 5px; left: 10px; font-size: 12px; font-weight: 600; }
+.computer { display: flex; gap: 8px; border-color: #6fb3e8; }
+.computer > .name { color: #9dcef5; }
+.account { border-color: var(--gold); }
+.account > .name { color: #f3c667; }
+.region { display: grid; align-content: center; height: calc(100% - 4px); margin-top: 4px; border-color: #5fc2a0; }
+.region > .name { color: #8fdcc0; }
+.chip { flex: 1; padding: 5px 8px; border-radius: 5px; background: #1b443b; font-size: 12px; line-height: 1.35; }
+.chip b { display: block; font-size: 13px; }
+.chip.on { box-shadow: 0 0 0 1.5px var(--gold); }
+.layers { display: grid; }
+.layers > * { grid-area: 1 / 1; }
+.arrow { display: grid; place-items: center; font-size: 12px; font-weight: 600; color: #f3c667; }
+.arrow > * { grid-area: 1 / 1; }
+.empty { position: absolute; inset: 24px 0 0; display: grid; place-items: center; font-size: 13px; color: #a9c4ba; }
+.things { display: flex; justify-content: center; align-items: end; gap: 26px; text-align: center; font-size: 12px; }
+.things svg { display: block; width: 74px; height: 66px; margin: 0 auto 3px; }
+.things path, .things ellipse, .things rect { fill: transparent; stroke: #a9c4ba; stroke-width: 2; stroke-dasharray: 4 4; transition: fill .6s, stroke .6s; }
+.things .on path, .things .on ellipse, .things .on rect { stroke-dasharray: none; }
+.things .on .fill { fill: var(--gold); stroke: #ffe2a1; }
+.things .on .top { fill: #b9811a; stroke: #ffe2a1; }
+.things .on .line { stroke: #ffe2a1; }
+.bucket-name { margin-top: 5px; text-align: center; font: 11.5px Consolas, monospace; color: #cfe3da; }
+
+/* Last scene: compare it with a house */
+.compare { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; align-content: center; text-align: center; font-size: 12px; color: #cfe3da; }
+.compare b { display: block; font-size: 14px; color: #fff; }
+.compare svg { width: 100%; max-width: 104px; height: 88px; }
+.compare path { fill: none; stroke: #9dcef5; stroke-width: 2; }
+.compare .preview path { stroke: #f3c667; stroke-dasharray: 4 4; }
+.compare .real path { fill: #5fc2a0; stroke: #c9f2e2; }
+.compare .real .door { fill: #0d2a24; }
+
+/* Code and terminal */
+.panel { grid-area: code; display: grid; grid-template-rows: 1fr auto; gap: 8px; font: 12px/1.5 Consolas, monospace; }
+.panel > div { border: 1px solid #2b4d45; border-radius: 6px; background: #081c18; overflow: hidden; }
+.panel .name { padding: 4px 10px; border-bottom: 1px solid #2b4d45; color: #a9c4ba; font-size: 11.5px; }
+.lines { padding: 5px 0; }
+.lines span { display: block; padding: 0 10px; border-left: 3px solid transparent; white-space: pre-wrap; overflow-wrap: anywhere; }
+.lines .on { border-left-color: var(--gold); background: #17423a; }
+.terminal .layers { padding: 5px 10px; min-height: 82px; }
+.terminal .layers > * { white-space: pre-wrap; overflow-wrap: anywhere; }
+.terminal b { color: #f3c667; }
+
+/* Caption and buttons */
+.captions { grid-area: captions; display: grid; margin: 0; padding: 9px 12px; border-left: 3px solid var(--gold); border-radius: 4px; background: #143a32; list-style: none; font-size: 15px; line-height: 1.4; }
+.ready .captions li { grid-area: 1 / 1; align-self: center; margin: 0; }
+.captions b { color: #f3c667; }
+.controls { grid-area: controls; display: flex; align-items: center; gap: 8px; }
+.controls button { min-width: 72px; padding: 6px 12px; border: 1px solid #5d8478; border-radius: 4px; background: transparent; color: #fff; font: inherit; font-weight: 600; cursor: pointer; }
+.controls button:hover:enabled { background: #1b443b; }
+.controls button:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; }
+.controls button:disabled { opacity: .4; cursor: default; }
+.controls [data-do=next] { border-color: var(--gold); background: var(--gold); color: #1c2a25; }
+.controls [data-do=next]:hover:enabled { background: #f3c667; }
+.count { margin-left: auto; font-size: 13px; color: #a9c4ba; }
+
+@container (min-width: 680px) {
+  .screen { grid-template-columns: 1fr 1.1fr; grid-template-areas: "bars bars" "stage code" "captions captions" "controls controls"; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .player *, .ready [data-show], .ready .captions li { transition: none; }
+}

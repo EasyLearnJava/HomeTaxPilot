@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Step 004: Add a budget alert | HomeTaxPilot</title>
+<link rel="stylesheet" href="../../site.css">
+<link rel="stylesheet" href="../../player.css">
+</head>
+<body class="lesson">
+<header class="side">
+  <div class="side-inner">
+    <a class="brand" href="../../index.html">HomeTaxPilot</a>
+    <nav aria-label="Main">
+      <a href="../../index.html">Home</a>
+      <a href="../000-define-scope-and-setup/step.html">Setup</a>
+      <a href="../001-create-s3-bucket/step.html">001 S3 bucket</a>
+      <a href="../002-add-terraform-variables/step.html">002 Variables</a>
+      <a href="../003-add-terraform-outputs/step.html">003 Outputs</a>
+      <a href="step.html" aria-current="page">004 Budget alert</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <h1>Add a budget alert</h1>
+  <p class="lead">Step 004. Get an email when your AWS spending passes a small limit. Finish <a href="../003-add-terraform-outputs/step.html">step 003</a> first, and delete its bucket.</p>
+
+  <section id="problem">
+    <h2>The problem</h2>
+    <p>Maya forgets to delete something in AWS. It costs money every day, and Maya finds out when the bill arrives.</p>
+    <p><strong>The answer:</strong> a <strong>budget</strong>, a monthly limit that AWS watches for you.</p>
+    <p><strong>What we gain:</strong> an early email. One budget covers the whole AWS account.</p>
+    <p class="warning">A budget only sends emails. It doesn't stop spending.</p>
+  </section>
+
+  <section id="watch">
+    <h2>See how it works</h2>
+    <div class="player" role="group" aria-label="How a budget sends an email, scene by scene">
+      <div class="screen">
+        <div class="bars" aria-hidden="true"></div>
+
+        <div class="stage" aria-hidden="true">
+          <div class="world" data-show="1-7">
+            <div class="box computer">
+              <span class="name">Your computer</span>
+              <div class="chip" data-show="2-7" data-on="2-3"><b>main.tf</b>limit and alerts</div>
+              <div class="chip" data-show="4-7" data-on="4"><b>terraform.tfvars</b>your email</div>
+            </div>
+            <div class="arrow">
+              <span data-show="5">&darr; create once</span>
+              <span data-show="6-7">&uarr; email to you</span>
+            </div>
+            <div class="box account">
+              <span class="name">Your AWS account: 123456789012</span>
+              <div class="box region">
+                <span class="name">Spending this month</span>
+                <div class="things" data-show="5-7">
+                  <div data-on="5-7">
+                    <svg viewBox="0 0 74 66"><path class="line" d="M9 54 a28 28 0 0 1 56 0 Z"/><path class="line" d="M37 54 L51 35"/></svg>
+                    budget
+                  </div>
+                  <div data-on="6-7">
+                    <svg viewBox="0 0 74 66"><rect class="fill" x="10" y="17" width="54" height="38" rx="4"/><path class="line" d="M11 20 L37 40 L63 20"/></svg>
+                    email alert
+                  </div>
+                </div>
+                <div class="bucket-name layers">
+                  <span data-show="1-4">$?.?? and nobody is watching</span>
+                  <span data-show="5">$0.40 of $5.00</span>
+                  <span data-show="6">$2.60 of $5.00, past half</span>
+                  <span data-show="7">$5.10 of $5.00, past the limit</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="panel">
+          <div>
+            <div class="name">main.tf (shortened)</div>
+            <div class="lines">
+<span data-show="2-7" data-on="2">resource "aws_budgets_budget" "monthly" {</span>
+<span data-show="2-7" data-on="2">  time_unit    = "MONTHLY"</span>
+<span data-show="2-7" data-on="2,7">  limit_amount = var.monthly_limit</span>
+<span data-show="3-7" data-on="3,6">  notification {</span>
+<span data-show="3-7" data-on="3,6">    threshold = 50</span>
+<span data-show="3-7" data-on="4,6">    subscriber_email_addresses = [var.alert_email]</span>
+<span data-show="3-7" data-on="3,6">  }</span>
+<span data-show="3-7" data-on="3,7">  notification { threshold = 100 ... }</span>
+<span data-show="2-7" data-on="2">}</span>
+            </div>
+          </div>
+          <div class="terminal">
+            <div class="name">Folder: C:\HomeTaxPilot\foundation\budget</div>
+            <div class="layers">
+<div data-show="1-4">No command yet. The code is only text in a file.</div>
+<div data-show="5"><b>terraform apply</b>
+Apply complete! Resources: 1 added, 0 changed, 0 destroyed.</div>
+<div data-show="6-7">No command needed. AWS keeps watching.</div>
+            </div>
+          </div>
+        </div>
+
+        <ol class="captions" aria-live="polite">
+          <li>Things you leave running can cost money, and <b>nobody tells you</b>.</li>
+          <li>So we describe a <b>budget</b>: a limit for each month.</li>
+          <li>We add two <b>alerts</b>: one at 50% of the limit, and one at 100%.</li>
+          <li>The alerts need <b>your email</b>. It stays in a file that Git ignores.</li>
+          <li><b>Apply</b> creates the budget once. We leave it running for every step.</li>
+          <li>Spending passes half of the limit, so AWS sends an <b>early warning</b>.</li>
+          <li>Spending passes the limit, so AWS sends another email. <b>Nothing is stopped</b>: you must act.</li>
+        </ol>
+
+        <div class="controls">
+          <button type="button" data-do="back">Back</button>
+          <button type="button" data-do="play">Play</button>
+          <button type="button" data-do="next">Next</button>
+          <span class="count"></span>
+        </div>
+      </div>
+    </div>
+    <p>The spending amounts are examples.</p>
+  </section>
+
+  <section id="what-it-creates">
+    <h2>What it creates</h2>
+    <p>One free budget, <code>hometaxpilot-monthly</code>: 5 US dollars a month, with emails at 50% and 100%.</p>
+    <p>Every step shares it, so the code is in <code>foundation\budget</code>, not in the step folder. Create it once and leave it running.</p>
+  </section>
+
+  <section id="the-code">
+    <h2>How the code works</h2>
+    <p>Folder: <code>C:\HomeTaxPilot\foundation\budget</code></p>
+    <div class="table stack"><table>
+      <thead><tr><th>File</th><th>Its job</th><th>In this step</th></tr></thead>
+      <tbody>
+      <tr><td><code>variables.tf</code></td><td>Asks for the inputs</td><td>An email, and a limit (5 if you don't give one)</td></tr>
+      <tr><td><code>terraform.tfvars</code></td><td>Your answers. You create it, and Git ignores it</td><td>Your email address</td></tr>
+      <tr><td><code>main.tf</code></td><td>Uses the inputs to build</td><td>The budget and two alerts</td></tr>
+      <tr><td><code>outputs.tf</code></td><td>Prints the result</td><td>The budget name</td></tr>
+      </tbody>
+    </table></div>
+    <p>The important part of <code>main.tf</code>:</p>
+<pre class="code"><code>resource "aws_budgets_budget" "monthly" {
+  ...
+  limit_amount = var.monthly_limit
+  ...
+  cost_types {
+    include_credit = false
+  }
+  ...
+  notification {
+    notification_type          = "ACTUAL"
+    comparison_operator        = "GREATER_THAN"
+    threshold                  = 50
+    threshold_type             = "PERCENTAGE"
+    subscriber_email_addresses = [var.alert_email]
+  }
+  ...
+  lifecycle {
+    prevent_destroy = true
+  }
+}</code></pre>
+    <ul>
+      <li><code>include_credit = false</code> counts the real cost, even while free AWS credits pay for it.</li>
+      <li><code>notification</code> says: when the actual cost is greater than 50 percent of the limit, email me. A second one does the same at 100.</li>
+      <li><code>prevent_destroy</code> stops anyone deleting the budget by mistake.</li>
+    </ul>
+  </section>
+
+  <section id="estimate">
+    <h2>Estimate a cost</h2>
+    <p>Before you create anything: <strong>price x amount = cost</strong>.</p>
+    <div class="table"><table>
+      <thead><tr><th>What</th><th>Price</th><th>We use</th><th>A month</th></tr></thead>
+      <tbody>
+      <tr><td>Budget emails</td><td>Free</td><td>1 budget</td><td>$0</td></tr>
+      <tr><td>S3 storage</td><td>$0.023 a GB</td><td>1 GB</td><td>$0.023</td></tr>
+      </tbody>
+    </table></div>
+    <p>Prices for <code>us-east-2</code>, December 2026. Today's prices: <a href="https://aws.amazon.com/aws-cost-management/aws-budgets/pricing/">Budgets</a>, <a href="https://aws.amazon.com/s3/pricing/">S3</a>.</p>
+    <details>
+      <summary>Your turn: what do 20 GB cost for one month?</summary>
+      <p>20 x $0.023 = <strong>$0.46</strong>.</p>
+    </details>
+  </section>
+
+  <section id="your-email">
+    <h2>Task 1: Get ready</h2>
+    <p>Create this file, with your own email address:</p>
+<p class="where">File: <code>C:\HomeTaxPilot\foundation\budget\terraform.tfvars</code></p>
+<pre class="code"><code>alert_email = "name@example.com"</code></pre>
+    <details>
+      <summary>Using the AWS user from the setup? Give it permission for budgets</summary>
+      <ol>
+        <li>Sign in to the <a href="https://console.aws.amazon.com/">AWS website</a> as an administrator. Open <strong>IAM</strong>, <strong>Users</strong>, <code>hometaxpilot-user</code>.</li>
+        <li>Choose <strong>Add permissions</strong>, <strong>Create inline policy</strong>, <strong>JSON</strong>, and paste this:
+<pre class="code"><code>{
+  "Version": "2012-10-17",
+  "Statement": [
+    {
+      "Effect": "Allow",
+      "Action": [
+        "budgets:ViewBudget",
+        "budgets:ModifyBudget",
+        "budgets:ListTagsForResource",
+        "budgets:TagResource",
+        "budgets:UntagResource"
+      ],
+      "Resource": "*"
+    }
+  ]
+}</code></pre></li>
+        <li>Choose <strong>Next</strong>, name it <code>hometaxpilot-budgets</code>, and choose <strong>Create policy</strong>.</li>
+      </ol>
+    </details>
+  </section>
+
+  <section id="create">
+    <h2>Task 2: Create the budget</h2>
+<p class="where">Folder: <code>C:\HomeTaxPilot</code> (the project folder)</p>
+<pre><code>cd foundation/budget</code></pre>
+<p class="where">Folder: <code>C:\HomeTaxPilot\foundation\budget</code></p>
+<pre><code>terraform init
+terraform plan
+terraform apply</code></pre>
+    <p>The plan should say <code>1 to add</code>. Check your email address in it, because a typing mistake means no alerts. After <code>apply</code>, type <code>yes</code>.</p>
+  </section>
+
+  <section id="check">
+    <h2>Task 3: Check it</h2>
+    <p>On the AWS website, open <strong>Billing and Cost Management</strong>, then <strong>Budgets</strong>. You should see <code>hometaxpilot-monthly</code>. No email comes until you pass half of the limit.</p>
+    <p>Then go back to the project folder. <strong>Don't delete the budget.</strong></p>
+<p class="where">Folder: <code>C:\HomeTaxPilot\foundation\budget</code></p>
+<pre><code>cd ../..</code></pre>
+    <p><strong>When an alert email arrives</strong>, delete the step you left running:</p>
+<p class="where">Folder: <code>C:\HomeTaxPilot</code> (the project folder)</p>
+<pre><code>python scripts/step.py destroy</code></pre>
+    <p>If no step is deployed, open <strong>Bills</strong> on the AWS website to see what costs money.</p>
+  </section>
+
+  <section id="problems">
+    <h2>If something goes wrong</h2>
+    <div class="table stack"><table>
+      <thead><tr><th>You see</th><th>What to do</th></tr></thead>
+      <tbody>
+      <tr><td>AccessDenied</td><td>Give your user the budget permission in task 1.</td></tr>
+      <tr><td>It asks for <code>var.alert_email</code></td><td>Check the name and folder of <code>terraform.tfvars</code>.</td></tr>
+      <tr><td>Instance cannot be destroyed</td><td>The protection is working. Leave the budget running.</td></tr>
+      <tr><td>Step 004 has no Terraform code to deploy</td><td>Don't use the script here. Follow task 2.</td></tr>
+      </tbody>
+    </table></div>
+  </section>
+</main>
+<script src="../../site.js"></script>
+<script src="../../player.js"></script>
+</body>
+</html>

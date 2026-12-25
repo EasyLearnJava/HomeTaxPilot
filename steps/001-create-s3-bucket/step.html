@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Step 001: Create an S3 bucket | HomeTaxPilot</title>
+<link rel="stylesheet" href="../../site.css">
+<link rel="stylesheet" href="../../player.css">
+</head>
+<body class="lesson">
+<header class="side">
+  <div class="side-inner">
+    <a class="brand" href="../../index.html">HomeTaxPilot</a>
+    <nav aria-label="Main">
+      <a href="../../index.html">Home</a>
+      <a href="../000-define-scope-and-setup/step.html">Setup</a>
+      <a href="step.html" aria-current="page">001 S3 bucket</a>
+      <a href="../002-add-terraform-variables/step.html">002 Variables</a>
+      <a href="../003-add-terraform-outputs/step.html">003 Outputs</a>
+      <a href="../004-add-budget-alert/step.html">004 Budget alert</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <h1>Create an S3 bucket</h1>
+  <p class="lead">Step 001. Use Terraform to create one private storage bucket in AWS, check it, then delete it safely. Finish the <a href="../000-define-scope-and-setup/step.html">setup</a> first.</p>
+
+  <section id="problem">
+    <h2>The problem</h2>
+    <p>Maya creates a bucket by clicking on the AWS website. A month later, nobody remembers which settings were chosen, or how to make the same one again.</p>
+    <p><strong>The answer:</strong> describe the bucket in a file, and let <strong>Terraform</strong> create it.</p>
+    <p><strong>What we gain:</strong> a written record, a preview before every change, and one command to delete it all.</p>
+  </section>
+
+  <section id="watch">
+    <h2>See how it works</h2>
+    <div class="player" role="group" aria-label="How code becomes a bucket, scene by scene">
+      <div class="screen">
+        <div class="bars" aria-hidden="true"></div>
+
+        <div class="stage" aria-hidden="true">
+          <div class="world" data-show="1-8">
+            <div class="box computer">
+              <span class="name">Your computer</span>
+              <div class="chip" data-on="1-4"><b>main.tf</b>the code you write</div>
+              <div class="chip layers" data-show="6-8" data-on="7-8">
+                <div data-show="6-7"><b>terraform.tfstate</b>1 bucket, 1 privacy block</div>
+                <div data-show="8"><b>terraform.tfstate</b>nothing left</div>
+              </div>
+            </div>
+            <div class="arrow">
+              <span data-show="5">&darr; preview only</span>
+              <span data-show="6">&darr; create</span>
+              <span data-show="8">&darr; delete</span>
+            </div>
+            <div class="box account">
+              <span class="name layers"><span data-show="1-2">Your AWS account</span><span data-show="3-8">Your AWS account: 123456789012</span></span>
+              <div class="box region" data-show="2-8">
+                <span class="name">us-east-2</span>
+                <div class="things" data-show="5-7">
+                  <div data-on="6-7">
+                    <svg viewBox="0 0 74 66"><path class="fill" d="M8 14 L17 60 Q37 67 57 60 L66 14"/><ellipse class="top" cx="37" cy="13" rx="29" ry="9"/></svg>
+                    bucket
+                  </div>
+                  <div data-on="6-7">
+                    <svg viewBox="0 0 74 66"><path class="line" d="M24 32 V20 a13 13 0 0 1 26 0 V32"/><rect class="fill" x="16" y="31" width="42" height="31" rx="4"/></svg>
+                    privacy block
+                  </div>
+                </div>
+                <div class="bucket-name" data-show="5-7">hometaxpilot-123456789012-001</div>
+              </div>
+              <span class="empty" data-show="1-4,8">Nothing here</span>
+            </div>
+          </div>
+
+          <div class="compare" data-show="9">
+            <div><svg viewBox="0 0 104 88"><path d="M14 42 L52 10 L90 42 M22 36 V80 H82 V36 M44 80 V56 H60 V80 M22 85 H82 M22 82 V88 M82 82 V88"/></svg><b>Drawing</b>your code</div>
+            <div class="preview"><svg viewBox="0 0 104 88"><path d="M14 42 L52 10 L90 42 M22 36 V80 H82 V36 M44 80 V56 H60 V80"/></svg><b>Preview</b>terraform plan</div>
+            <div class="real"><svg viewBox="0 0 104 88"><path d="M12 42 L52 8 L92 42 H82 V80 H22 V42 Z"/><path class="door" d="M44 80 V56 H60 V80 Z"/></svg><b>House</b>terraform apply</div>
+          </div>
+        </div>
+
+        <div class="panel">
+          <div>
+            <div class="name">main.tf (shortened)</div>
+            <div class="lines">
+<span data-show="2-9" data-on="2">provider "aws" {</span>
+<span data-show="2-9" data-on="2">  region = "us-east-2"</span>
+<span data-show="2-9" data-on="2">}</span>
+<span data-show="3-9" data-on="3">data "aws_caller_identity" "current" {}</span>
+<span data-show="4-9" data-on="4">resource "aws_s3_bucket" "site" {</span>
+<span data-show="4-9" data-on="4">  bucket = "hometaxpilot-${...}-001"</span>
+<span data-show="4-9" data-on="4">}</span>
+<span data-show="4-9" data-on="4">resource "aws_s3_bucket_public_access_block" "site" {</span>
+<span data-show="4-9" data-on="4">  bucket = aws_s3_bucket.site.id</span>
+<span data-show="4-9" data-on="4">  ...</span>
+<span data-show="4-9" data-on="4">}</span>
+            </div>
+          </div>
+          <div class="terminal">
+            <div class="name">Folder: C:\HomeTaxPilot\steps\001-create-s3-bucket\infra</div>
+            <div class="layers">
+<div data-show="1-4">No command yet. The code is only text in a file.</div>
+<div data-show="5"><b>terraform plan</b>
+Plan: 2 to add, 0 to change, 0 to destroy.</div>
+<div data-show="6"><b>terraform apply</b>
+Apply complete! Resources: 2 added, 0 changed, 0 destroyed.</div>
+<div data-show="7"><b>terraform state list</b>
+data.aws_caller_identity.current
+aws_s3_bucket.site
+aws_s3_bucket_public_access_block.site</div>
+<div data-show="8"><b>terraform destroy</b>
+Destroy complete! Resources: 2 destroyed.</div>
+<div data-show="9">Your turn: start with Task 1 below.</div>
+            </div>
+          </div>
+        </div>
+
+        <ol class="captions" aria-live="polite">
+          <li>How does <b>code</b> on your computer become a <b>bucket</b> in AWS?</li>
+          <li>First, choose the <b>region</b>: where in the world to create things.</li>
+          <li>Next, look up your <b>account number</b>. It helps make the bucket name unique.</li>
+          <li>Then describe the <b>bucket</b> and its <b>privacy block</b>. Nothing exists in AWS yet.</li>
+          <li><b>Plan</b> is a preview. It shows what would be created, and changes nothing.</li>
+          <li><b>Apply</b> creates both in AWS, after you type <b>yes</b>.</li>
+          <li>The <b>state file</b> is Terraform's record of what it created. Never delete it while the step is deployed.</li>
+          <li><b>Destroy</b> uses that record to delete both.</li>
+          <li>Think of building a house: code is the <b>drawing</b>, plan is the <b>preview</b>, and apply <b>builds</b> it.</li>
+        </ol>
+
+        <div class="controls">
+          <button type="button" data-do="back">Back</button>
+          <button type="button" data-do="play">Play</button>
+          <button type="button" data-do="next">Next</button>
+          <span class="count"></span>
+        </div>
+      </div>
+    </div>
+    <p>The code is shortened, and <code>terraform init</code> is left out. The full code and commands are below.</p>
+  </section>
+
+  <section id="what-it-creates">
+    <h2>What it creates</h2>
+    <p>One private S3 bucket, <code>hometaxpilot-(your account number)-001</code>, with all public access blocked. S3 is where AWS stores files. An empty bucket has no storage charge.</p>
+  </section>
+
+  <section id="the-code">
+    <h2>How the code works</h2>
+    <p>Folder: <code>C:\HomeTaxPilot\steps\001-create-s3-bucket\infra</code></p>
+    <div class="table stack"><table>
+      <thead><tr><th>File</th><th>Its job</th><th>Who makes it</th></tr></thead>
+      <tbody>
+      <tr><td><code>main.tf</code></td><td>Describes what to build</td><td>Already written for you</td></tr>
+      <tr><td><code>.terraform.lock.hcl</code></td><td>Keeps everyone on the same AWS provider version</td><td>Already there</td></tr>
+      <tr><td><code>terraform.tfstate</code></td><td>Records what Terraform created</td><td>Terraform, when you apply</td></tr>
+      </tbody>
+    </table></div>
+    <p class="warning">Never delete the state file while the bucket exists. Terraform needs it to know what to delete.</p>
+    <p>The important part of <code>main.tf</code>:</p>
+<pre class="code"><code>provider "aws" {
+  region = "us-east-2"
+  ...
+}
+
+data "aws_caller_identity" "current" {}
+
+resource "aws_s3_bucket" "site" {
+  bucket = "hometaxpilot-${data.aws_caller_identity.current.account_id}-001"
+  ...
+  force_destroy = true
+}
+
+resource "aws_s3_bucket_public_access_block" "site" {
+  bucket = aws_s3_bucket.site.id
+  ...
+}</code></pre>
+    <ul>
+      <li><code>provider</code> connects Terraform to AWS, in one region.</li>
+      <li><code>data</code> reads something that exists: your account number. It makes the bucket name unique.</li>
+      <li><code>resource</code> creates something: the bucket, then its privacy settings.</li>
+      <li><code>force_destroy</code> lets Terraform delete the bucket even with files in it. Use it for lessons only.</li>
+    </ul>
+  </section>
+
+  <section id="run-by-hand">
+    <h2>Task 1: Create the bucket</h2>
+<p class="where">Folder: <code>C:\HomeTaxPilot</code> (the project folder)</p>
+<pre><code>cd steps/001-create-s3-bucket/infra</code></pre>
+    <p>Run these one at a time:</p>
+<p class="where">Folder: <code>C:\HomeTaxPilot\steps\001-create-s3-bucket\infra</code></p>
+<pre><code>terraform init
+terraform validate
+terraform plan
+terraform apply</code></pre>
+    <div class="table stack"><table>
+      <thead><tr><th>Command</th><th>What it does</th></tr></thead>
+      <tbody>
+      <tr><td><code>init</code></td><td>Downloads the AWS provider.</td></tr>
+      <tr><td><code>validate</code></td><td>Checks the code for mistakes.</td></tr>
+      <tr><td><code>plan</code></td><td>Previews the changes: <code>+</code> create, <code>~</code> change, <code>-</code> delete. It should say <code>2 to add</code>.</td></tr>
+      <tr><td><code>apply</code></td><td>Shows the plan again, and creates the bucket when you type <code>yes</code>.</td></tr>
+      </tbody>
+    </table></div>
+  </section>
+
+  <section id="check">
+    <h2>Task 2: Check it</h2>
+<p class="where">Folder: <code>C:\HomeTaxPilot\steps\001-create-s3-bucket\infra</code></p>
+<pre><code>terraform plan</code></pre>
+    <p>It should say <code>No changes</code>, because AWS matches the code. On the AWS website, open <strong>S3</strong> to see your bucket.</p>
+  </section>
+
+  <section id="delete">
+    <h2>Task 3: Delete it</h2>
+<p class="where">Folder: <code>C:\HomeTaxPilot\steps\001-create-s3-bucket\infra</code></p>
+<pre><code>terraform destroy
+cd ../../..</code></pre>
+    <p>Check that it says <code>2 to destroy</code>, then type <code>yes</code>. This also deletes any files in the bucket.</p>
+  </section>
+
+  <section id="use-the-script">
+    <h2>Task 4: Do it with the script</h2>
+    <p>The script runs the same commands. It asks before each change, and allows only one deployed step at a time.</p>
+<p class="where">Folder: <code>C:\HomeTaxPilot</code> (the project folder)</p>
+<pre><code>python scripts/step.py deploy 001
+python scripts/step.py status
+python scripts/step.py destroy</code></pre>
+    <p>Finish with <code>destroy</code>, so nothing is left in AWS.</p>
+  </section>
+
+  <section id="problems">
+    <h2>If something goes wrong</h2>
+    <div class="table stack"><table>
+      <thead><tr><th>You see</th><th>What to do</th></tr></thead>
+      <tbody>
+      <tr><td>Another step is still deployed</td><td>In <code>C:\HomeTaxPilot</code>, run <code>python scripts/step.py destroy</code>.</td></tr>
+      <tr><td>A credentials error</td><td>Repeat <a href="../000-define-scope-and-setup/step.html#check-connection">task 6 of the setup</a>.</td></tr>
+      <tr><td>The bucket name already exists</td><td>Look at that bucket in S3 before you delete anything.</td></tr>
+      <tr><td>AWS shows nothing right after a deploy</td><td>Wait a few minutes. The labels take time to appear.</td></tr>
+      </tbody>
+    </table></div>
+  </section>
+</main>
+<script src="../../site.js"></script>
+<script src="../../player.js"></script>
+</body>
+</html>

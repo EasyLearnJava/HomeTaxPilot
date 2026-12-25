@@ -13,6 +13,10 @@
     <nav aria-label="Main">
       <a href="../../index.html">Home</a>
       <a href="step.html" aria-current="page">Setup</a>
+      <a href="../001-create-s3-bucket/step.html">001 S3 bucket</a>
+      <a href="../002-add-terraform-variables/step.html">002 Variables</a>
+      <a href="../003-add-terraform-outputs/step.html">003 Outputs</a>
+      <a href="../004-add-budget-alert/step.html">004 Budget alert</a>
     </nav>
   </div>
 </header>
@@ -23,7 +27,7 @@
 
   <section id="install-tools">
     <h2>Task 1: Install the tools</h2>
-    <p>Run each command in a terminal. If it shows the right version, you already have that tool.</p>
+    <p>Run each command in a terminal, from any folder. If it shows the right version, you already have that tool.</p>
     <div class="table"><table>
       <thead><tr><th>Tool</th><th>Check it</th><th>You need</th></tr></thead>
       <tbody>
@@ -40,9 +44,11 @@
   <section id="download-project">
     <h2>Task 2: Download the project</h2>
     <p>On Windows, use a short folder like this one. Windows limits how long a file path can be, and Terraform's paths are long.</p>
+<p class="where">Folder: any</p>
 <pre><code>git clone https://github.com/EasyLearnJava/HomeTaxPilot.git C:\HomeTaxPilot
 cd C:\HomeTaxPilot</code></pre>
-    <p>On Mac or Linux, any folder is fine.</p>
+    <p>The second command moves you into <code>C:\HomeTaxPilot</code>. The lessons call this the <strong>project folder</strong>.</p>
+    <p>On Mac or Linux, you can download it anywhere. Use that folder wherever a lesson says <code>C:\HomeTaxPilot</code>.</p>
   </section>
 
   <section id="create-user">
@@ -77,6 +83,7 @@ cd C:\HomeTaxPilot</code></pre>
   <section id="save-key">
     <h2>Task 5: Save the key on your computer</h2>
     <p>If this computer already uses another AWS account, stop here first. This command replaces the default keys.</p>
+<p class="where">Folder: any</p>
 <pre><code>aws configure</code></pre>
     <div class="table"><table>
       <thead><tr><th>It asks for</th><th>Enter</th></tr></thead>
@@ -92,6 +99,7 @@ cd C:\HomeTaxPilot</code></pre>
 
   <section id="check-connection">
     <h2>Task 6: Check the connection</h2>
+<p class="where">Folder: any</p>
 <pre><code>aws configure list
 aws sts get-caller-identity</code></pre>
     <ul>
@@ -107,6 +115,7 @@ aws sts get-caller-identity</code></pre>
       <li>The project is on your computer, in a short folder if you use Windows.</li>
       <li><code>aws sts get-caller-identity</code> shows the right account.</li>
     </ul>
+    <p>Next: <a href="../001-create-s3-bucket/step.html">create an S3 bucket</a>.</p>
   </section>
 
   <section id="problems">
@@ -119,7 +128,7 @@ aws sts get-caller-identity</code></pre>
       <tr><td>InvalidClientTokenId</td><td>The access key is wrong, turned off or deleted. Repeat tasks 4 and 5.</td></tr>
       <tr><td>SignatureDoesNotMatch</td><td>The secret key was pasted wrongly. Repeat task 5.</td></tr>
       <tr><td>AccessDenied</td><td>The key works, but the user needs a permission from task 3.</td></tr>
-      <tr><td>The wrong account</td><td>Run <code>aws configure list</code> to see where the keys come from. A setting such as <code>AWS_PROFILE</code> may be replacing them.</td></tr>
+      <tr><td>The wrong account</td><td>From any folder, run <code>aws configure list</code> to see where the keys come from. A setting such as <code>AWS_PROFILE</code> may be replacing them.</td></tr>
       </tbody>
     </table></div>
   </section>
